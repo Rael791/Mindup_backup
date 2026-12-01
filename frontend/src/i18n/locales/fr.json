@@ -1,0 +1,915 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "vision": "Ma Vision",
+    "domains": "services",
+    "about": "À Propos de moi",
+    "investment": "Investissement",
+    "contact": "Contact",
+    "cta": "Séance Découverte"
+  },
+  "hero": {
+    "title1": "Mind'UP by Sanaa Ait Balla",
+    "title2": "Ta culture est ta première langue psychologique",
+    "subtitle": "Mind'UP maîtrise cette grammaire invisible. L'alliance exclusive entre standards ICF et intelligence des cultures arabes et européens pour expatriés et multiculturels.",
+    "cta1": "Accéder à cet accompagnement sur mesure",
+    "cta2": "Découvre l'approche",
+    "slide2_title": " Tu n'es pas un rôle. Tu es un univers..",
+    "slide2_subtitle": "Coaching systémique & accompagnement psychologique qui célèbre la pleine humanité d'hommes et femmes, libérés des attentes qui étouffent.",
+    "slide2_cta": "Commencer en toute confiance"
+  },
+  "recognition": {
+    "title": "Tu n´es pas l'acteur de ta vie, tu-en es l'auteur.",
+    "subtitle": "Et si ton épuisement n'était pas un manque de force, mais un excès de rôles à jouer ?",
+    "p1": "Le matin, tu enfiles ton costume de professionnel compétent. Le soir, tu endosses ton rôle de parent patient, de conjoint présent... Entre les deux, tu es  le fils ou la fille dévoué(e), l'ami fidèle, le collègue fiable...  ",
+    "p2": "Mais dans le silence de la nuit, une question persiste : Qui suis-je quand personne n'a besoin de moi ?",
+    "p3": "Cette fatigue que tu traînes n'est pas un manque de sommeil. C'est l'épuisement de devoir constamment de jouer le rôle au lieu d'être plainement l´humain merveilleusement imparfait, infiniment aimant, et profondément nécessaire. ",
+    "quote": "Et c'est ici que Mind Up commence",
+    "mindupDefinition": "C'est quoi Mind'UP",
+    "mindupDescription": "Mind'Up est l'espace où l'homme n'est pas réduit à \"celui qui pourvoit\" il est l'humain qui ressent tout, profondément. tu es né pour être vrai et ta vulnérabilité est le lieu où ton amour respire. Nous célébrons la femme qui a le droit d'être entière, au-delà des attentes, Tu n'as pas à te perdre pour aimer, c'est en devenant toi que ton amour devient un refuge, pas un sacrifice. Nous honorons l'humain en vous, avec ses failles magnifiques et sa force authentique.",
+    "harmonyQuote": "Parce que l'harmonie naît quand deux êtres complets se choisissent, et non quand deux moitiés se cherchent.",
+    "revolutionQuote": "Parce que la plus grande révolution commence par reconnaître ce qui, en nous, demeure universel.",
+    "humanityStatement": "Ce n'est pas une question de genre, mais d'humanité.",
+    "previewTitle": "Pourquoi Mind'UP ?",
+    "previewP1": "Par ce qu'il est temps de sortir du mode survie, de quitter les injonctions figées et de revisiter avec clarté la manière dont vous prenez soin de vous et de ceux qui comptent pour vous. je t'accompagne avec un cadre scientifique, systémique et psychologique de haut niveau, en toute confidentialité.",
+    "previewP2": "Mind'Up est l'espace où la femme a le droit d'être entière, au-delà des attentes, et où l'homme est l´être qui ressent tout profondément, tu es né pour être vrai et ta vulnérabilité est le lieu où ta force respire.",
+    "previewTitle1": "I am The Mind'UP Architect",
+    "previewP11": " L'harmonie naît quand deux êtres entiers se choisissent, pas quand deux moitiés cherchent à se compléter.",
+    "previewP22": "Nous honorons l'humain en vous, avec ses failles magnifiques et sa force authentique.",
+    "cta": "Réservez Votre Séance Découverte "
+  },
+  "vision": {
+    "title": "La Science de l'Âme",
+    "title2": "et le Système de la Vie",
+    "subtitle": "Mind'Up — Bien plus qu'un coaching",
+    "text1": "Trouver le bon coach, c'est trouver un allié stratégique qui comprend les codes culturels et le langage du silence de ton histoire.",
+    "text2": "Il doit posséder l'empathie pour entendre ta vulnérabilité et la rigueur pour la transformer en force.",
+    "text3": "Il doit te poser les questions systémiques qui réveillent ta propre sagesse.",
+    "approach": "Une approche systémique, interculturelle et profondément humaine",
+    "altTitle": "Au-delà du coaching ",
+    "altTitle2": "classique",
+    "cards": [
+      {
+        "title": "Approche Systémique",
+        "body": "Tu évolues dans un système (famille, entreprise, culture). Nous cartographions ces interactions pour identifier les véritables leviers de changement."
+      },
+      {
+        "title": "Intelligence interculturelle",
+        "body": "Je ne te demanderai jamais de renier ton héritage pour réussir. Nous décodons ensemble les codes implicites de tes différents mondes.."
+      },
+      {
+        "title": "Professionnelle ICF & ISO ",
+        "body": "Une déontologie stricte, une confidentialité absolue et des méthodes dont l'efficacité est validée. Une Psychologie profonde qui travaille sur tes croyances, tes blessures, tes forces cachées."
+      }
+    ],
+    "philo": {
+      "bgAlt": "Paysage montagneux sous un ciel étoilé",
+      "title": "La Philosophie",
+      "brand": "Mind → Up",
+      "subtitle": "Avant de monter, il faut comprendre ce qui t'ancre. Ce qui t'alourdit.",
+      "mind": {
+        "title": "Mind",
+        "kicker": "Le Territoire Intérieur",
+        "body": "Nous apprivoisons le mental. Nous identifions les croyances limitantes héritées, les conflits intérieurs et les blocages qui parasitent ta prise de décision.",
+        "note": "Comprendre les racines de tes schémas intérieurs"
+      },
+      "up": {
+        "title": "Up",
+        "kicker": "L'Élévation en Action",
+        "body": "Nous passons de la compréhension à la création. Nous définissons une boussole personnelle pour renforcer ta résilience et incarner la version la plus alignée de toi-même.",
+        "note": "Créer la femme que tu es destinée à devenir."
+      },
+      "footer": "Transformer ta vie commence par transformer ta relation avec toi-même."
+    }
+  },
+  "domains": {
+    "title": "Champs de Transformation",
+    "subtitle": "Trois espaces pour vous recentrer, ancrer et transformer, à votre rythme, selon votre vécu.",
+    "quote": "Ces espaces ne changent pas qui vous êtes, ils vous ramènent à vous-même, là où tout commence et où tout devient possible.",
+    "domain1": {
+      "title": "L'Art d'Être Soi",
+      "subtitle": "Alignement personnel & identitaire ",
+      "shortTitle": "Être Soi",
+      "intro": "Pour les femmes et les hommes qui veulent retrouver leur essence au-delà des rôles quotidiens, entre  « Je dois tenir » et « J’aimerais tout arrêter, juste pour respirer… ».",
+      "bullets": [
+        "Créer un ancrage personnel solide.",
+        "Identifier et neutraliser le critique intérieur.",
+        "Retrouver le sens au-delà de la performance.",
+        "Perdu entre « plan A » et « plan B » "
+      ],
+      "impact": "Quand tu retrouves ton axe intérieur, tes relations deviennent un choix conscient et source d'énergie.",
+      "cta": "Retrouver mon essence"
+    },
+    "domain2": {
+      "title": "Le couple en Renaissance",
+      "subtitle": "Futurs et Nouveaux Parents & Couple",
+      "shortTitle": "Parentalité",
+      "intro": "Pour les Couples et Parents souhaitant transformer les tensions en piliers.",
+      "bullets": [
+        "Nouveau parent et tu ressens des émotions que tu n'oses pas exprimer",
+        "Rétablir une communication authentique (CNV).",
+        "Pacifier les conflits et les projections mutuelles.",
+        "Construire une fondation familiale basée sur l'amour, non la logistique."
+      ],
+      "impact": "Quand le couple devient un espace de vérité partagée, la famille respire, grandit et s'unit.",
+      "cta": "Accueillir cette renaissance"
+    },
+    "domain3": {
+      "title": "Les Tisserands de Mondes",
+      "subtitle": "Pour l'Expatrié et l'Être entre deux cultures cherchant sa place.",
+      "shortTitle": "Entre Mondes",
+      "intro": "Pour ceux qui naviguent entre les cultures et cherchent à se sentir chez eux, en eux.",
+      "bullets": [
+        "Transformer la double appartenance en force de leadership.",
+        "Gérer la solitude et le sentiment de décalage.",
+        "Développer l'intelligence interculturelle stratégique.",
+        "Sspirer à s'ancrer en soi, peu importe le lieu ou la culture"
+      ],
+      "impact": "Quand tu apprends à habiter ton être, le monde entier devient ton espace intérieur.",
+      "cta": "Créer mon ancrage"
+    }
+  },
+  "whychoose": {
+    "title": "Ma méthodologie.",
+    "transition": "L’Intelligence Interculturelle, rendue opérationnelle ",
+    "kicker": "",
+    "narr": {
+      "p1": "Mon approche repose sur une alchimie rare : la lecture systémique qui dévoile les dynamiques invisibles, la profondeur psychologique qui éclaire les mécanismes internes, et l’intelligence interculturelle qui honore les codes et les identités multiples. ",
+      "p2": "Ensemble, ces trois piliers créent un cadre qui ne se contente pas d’expliquer, mais qui transforme : une démarche précise, sensible et stratégiquement lucide, capable d’aligner ton histoire, ton contexte et tes choix pour te faire avancer avec justesse et cohérence, entre",
+      "li1": "PERFORMANCE ET ÉMOTION ",
+      "li2": "STRUCTURE ET LIBERTÉ ",
+      "li3": "DEVOIR ET SENS "
+    },
+    "coachImgAlt": "Coaching — présence & clarté",
+    "carousel": {
+      "title": "En un coup d'œil"
+    },
+    "card": {
+      "method": {
+        "badge": "Simple, profonde, structurée",
+        "title": "Ma méthodologie",
+        "i1": "Tu n'as pas besoin de tout savoir ni d'avoir « déjà essayé ». Ce qui suffit : ton engagement, l'envie d'y voir clair, et le courage d'être vrai.",
+        "i2": "De mon côté : Mon cadre d’excellence qui s’ancre dans des standards allemands exigeants (ICF, ISO 17024) et s’incarne avec la douceur d’une empathie orientale qui écoute jusqu’au non-verbal.",
+        "listTitle": "Ici, la science rencontre l’âme",
+        "l1": "Cadre pro & confidentiel : éthique, clarté, objectifs partagés.",
+        "l2": "Regard systémique : tu n'es pas isolé·e ; on explore les interactions (famille, travail, culture).",
+        "l3": "Psychologie appliquée : émotions, croyances, comportements — pour des changements concrets.",
+        "l4": "Écoute interculturelle : on respecte la langue du cœur et les codes de ton histoire."
+      },
+      "process": {
+        "badge": "Le Processus Mind'UP",
+        "title": "De l'élan à l'incarnation",
+        "s1": "Oser — faire le premier pas.",
+        "s2": "Comprendre — mettre en lumière vos patterns et besoins réels.",
+        "s3": "Transformer — choisir des réponses nouvelles, ajustées.",
+        "s4": "Incarner — ancrer ces choix, simplement, au quotidien.",
+        "note": "Pas de recettes toutes faites : vos réponses existent déjà, on vous aide à les entendre."
+      },
+      "tools": {
+        "badge": "Outils & Approches",
+        "title": "Clairs, utiles, sans jargon",
+        "l1": "Recadrage de croyances et hygiène mentale",
+        "l2": "Lecture de l'histoire et des répétitions",
+        "l3": "Voix/parts intérieures, conflits internes",
+        "l4": "Questions systémiques, décision",
+        "l5": "Clarification d'objectif, mise en mouvement",
+        "l6": "Communication apaisée, régulation du stress"
+      }
+    },
+    "quiz": {
+      "title": "Par où commencer ? 30 secondes pour le sentir",
+      "q1": "Je suis présent(e) pour tout le monde… sauf pour moi.",
+      "q2": "Je suis fatigué(e) d'être « fort(e) », impeccable, raisonnable.",
+      "q3": "Je sais que quelque chose doit changer, sans réussir à le nommer.",
+      "q4": "Je me connais surtout par mes rôles ; ce que je veux vraiment reste flou.",
+      "score": "Score"
+    },
+    "signal": {
+      "green": "Signal intérieur : calme",
+      "amber": "Signal intérieur : à écouter",
+      "red": "Signal intérieur : prioritaire"
+    },
+    "cta": "Réserver ma séance découverte"
+  },
+  "art": {
+    "hero": {
+      "alt": "Personne en méditation retrouvant son alignement intérieur",
+      "badge": "Transformation systémique • Hommes & Femmes",
+      "title": "L’Être au-delà du rôle",
+      "subtitle": "Et si votre épuisement n'était pas un manque de force, mais un excès de rôles à jouer?",
+      "links": {
+        "scope": "Scope",
+        "prevention": "Prévention",
+        "contact": "Contact"
+      },
+      "cta": "Je fais le premier pas"
+    },
+    "intro": {
+      "title": "Cher être humain aux multiples roles ...",
+      "p1": {
+        "beforeQuote": "Vous vous reconnaîtrez peut-être dans ce portrait : vous enfilez le costume du/de la professionnel·le compétent·e, du parent dédié, de l’ami fiable. Mais dans le silence, une question persiste : ",
+        "quote": "« Qui suis-je quand personne n'a besoin de moi ? »"
+      },
+      "man": {
+        "title": "L’homme derrière l’armure",
+        "body": "On t’a appris « Pourvoir, Protéger, Réussir ». Alors il se tait, il serre les dents, des « tout va bien » même quand ça brûle à l’intérieur. Il finit par se sentir invisible, même dans sa propre vie. Pourtant, sous cette armure étincellante, bat un cœur qui a soif de tendresse, de reconnaissance, de la simple permission d'être fragile parfois.Tu es un être humain avant ton genre et ta vraie valeur réside dans cette humanité qu'on t'a appris à cacher."
+      },
+      "woman": {
+        "title": "La femme derrière l’héroïne",
+        "body": "On t'a dit -tu peux tout avoir- et tu as cru que cela signifiait -tu dois tout faire-. Tu cours entre ton indépendance revendiquée et cette voix intérieure qui murmure que la vulnérabilité n'est pas une trahison. Mais sous cette armure de femme accomplie qui aspire à lâcher prise, à être aimée et respectée  pour l'être unique qu'elle est pas pour ce qu´elle accomplit. Ta véritable puissance ne réside pas dans ce que tu accomplis, mais dans qui tu es quand tu cesses d'accomplir.."
+      }
+    },
+    "scope": {
+      "title": "Ce sur quoi nous travaillons, concrètement",
+      "description": "Clarification des objectifs, prise de décision, travail sur les croyances, les valeurs, l’estime de soi et la place que vous vous autorisez à prendre. L’enjeu : ajuster votre trajectoire avant que le « mode survie » ne devienne la norme.",
+      "cards": [
+        "• Définir un objectif clair (+ critères de succès)\n• Prendre une décision alignée (pro/perso)",
+        "• Identifier & recadrer des croyances limitantes\n• Clarifier ses valeurs et ses limites",
+        "• Renforcer l’estime de soi et l’auto-compassion\n• Réguler le stress et l’auto-critique",
+        "• Construire des routines d’hygiène mentale\n• Communiquer avec clarté et respect"
+      ],
+      "notice": "En cas de signes intenses ou durables (troubles du sommeil, crises d’angoisse, idées noires, épuisement majeur), consultez un·e médecin ou un·e spécialiste en santé mentale. Cet accompagnement ne se substitue pas à un suivi médical ou psychothérapeutique."
+    },
+    "prevention": {
+      "badge": "Quand le corps dit stop, mais la tête continue",
+      "title": "Ignorer ces signaux a un impact concret sur votre santé mentale.",
+      "p1": "À force de « tenir », de relativiser ce que vous ressentez ou de considérer vos émotions comme un frein, le système nerveux sature : fatigue persistante, irritabilité, difficultés de concentration, perte de plaisir, pilotage automatique. Sur la durée : épuisement émotionnel, états anxieux, burn-out.",
+      "p2": "Notre travail intervient en amont : objectifs, décisions, croyances, valeurs, estime de soi et posture. Le but : corriger la trajectoire avant que le « mode survie » ne devienne la norme.",
+      "p3": "Si les signes deviennent intenses ou durables et impactent le sommeil, le travail ou les relations – avec idées noires, crises d’angoisse ou épuisement majeur –, consultez un·e médecin ou un·e spécialiste. Cet accompagnement ne remplace pas un suivi médical.",
+      "sidebar": {
+        "title": "Signaux à surveiller",
+        "items": [
+          "Troubles du sommeil persistants, fatigue au réveil.",
+          "Irritabilité, hypersensibilité, tensions relationnelles.",
+          "Brouillard mental, oublis, baisse de concentration.",
+          "Sensation de hamster wheel pro/famille, perte de sens."
+        ]
+      }
+    },
+    "tabs": {
+      "before": "Avant",
+      "after": "Après",
+      "beforeItems": [
+        "Identité collée aux rôles et à la performance",
+        "Conflits alimentés par des schémas inconscients",
+        "Besoins et limites mal nommés, mal posés"
+      ],
+      "afterItems": [
+        "Permission d’exister au-delà des fonctions",
+        "Communication claire et compatissante",
+        "Présence calme, alignée, naturellement attractive"
+      ]
+    },
+    "cta": {
+      "title": "Passer du mode « survie » au mode « création »",
+      "body": "Planifions l’étape #1 : un échange ciblé pour clarifier votre objectif prioritaire et votre prochain pas.",
+      "button": "Je fais le premier pas"
+    },
+    "testimonial": {
+      "quote": "« Je ne savais même pas à quel point je m’étais perdu de vue. Aujourd’hui, je me reconnais enfin dans mon propre reflet. »",
+      "alt": "Portrait Marc",
+      "name": "Marc, 42 ans",
+      "meta": "3 mois d’accompagnement"
+    },
+    "quiz": {
+      "label": "Diagnostic",
+      "buttonPrimary": "Découvrir mon parcours sur mesure",
+      "buttonRetry": "Refaire le test",
+      "questions": [
+        {
+          "question": "Quand vous êtes seul·e, vous ressentez souvent...",
+          "options": [
+            "Un calme profond et une paix intérieure",
+            "Une légère inquiétude sans savoir pourquoi",
+            "Le besoin de vous occuper pour éviter de penser",
+            "Une fatigue profonde et un sentiment de vide"
+          ]
+        },
+        {
+          "question": "Votre valeur personnelle, vous la mesurez surtout par...",
+          "options": [
+            "Ce que vous accomplissez et réussissez",
+            "Ce que les autres pensent de vous",
+            "Votre capacité à aider et soutenir",
+            "Votre être profond, indépendamment des résultats"
+          ]
+        },
+        {
+          "question": "Face à l'émotion, votre réaction habituelle est...",
+          "options": [
+            "La contrôler et la garder pour vous",
+            "L'exprimer immédiatement",
+            "Chercher à comprendre son message",
+            "Vous sentir dépassé·e et submergé·e"
+          ]
+        }
+      ],
+      "results": {
+        "aligne": {
+          "title": "Vous êtes sur le chemin de l'alignement.",
+          "message": "Votre connexion à vous-même est solide. Nous pouvons approfondir cette harmonie."
+        },
+        "enConscience": {
+          "title": "Votre conscience s'éveille.",
+          "message": "Vous sentez le décalage et cherchez l'alignement. C'est le moment parfait pour cette transformation."
+        },
+        "enTransformation": {
+          "title": "Votre être appelle le changement.",
+          "message": "Les rôles pèsent lourd. Il est temps de retrouver votre essence véritable."
+        }
+      }
+    }
+  },
+  "journey": {
+    "title": "Notre Voyage Ensemble",
+    "headerSuffix": "Le Processus de Refondation",
+    "headerLead": "Notre parcours est structuré en 4 phases d'ancrage, conçues pour passer de la lucidité à l'autonomie. Un chemin clair, exigeant, et profondément humain.",
+    "steps": {
+      "1": {
+        "title": "Première Rencontre",
+        "subtitle": "30 minutes offertes",
+        "description": "Un moment sans engagement pour nous découvrir. Tu partages ton histoire, je t'écoute et ensemble, on voit si ça résonne.",
+        "duration": ""
+      },
+      "2": {
+        "title": "Clarification et Définition d'Objectif",
+        "subtitle": "Ensemble, nous clarifions ta destination",
+        "description": "Qu'est-ce qui urge? Où souhaites-tu aller ? Qui choisis-tu de devenir ?",
+        "duration": "1ère séance"
+      },
+      "3": {
+        "title": "Sessions de Transformation",
+        "subtitle": "L'accompagnement au cœur",
+        "description": "Filtrer ce qui vient de toi, Identifier ce qui te limite, Comprendre comment ton environnement influence tes choix, et plus ....",
+        "duration": "6-10 x 45-90min"
+      },
+      "4": {
+        "title": "Intégration et Autonomie",
+        "subtitle": "Tu deviens maître de ta croissance",
+        "description": "Intégrer tes racines et ton présent pour une nouvelle compréhension de toi-même, tu continues ton chemin avec une confiance ancrée et une boussole intérieure claire.",
+        "duration": "Pour la vie"
+      }
+    },
+    "ctaTitle": "Prêt à commencer ton voyage de transformation ?",
+    "ctaText": "Le premier pas est une conversation, pas un engagement. Contacte-moi pour une conversation de clarification de 30 minutes, sans aucun engagement.",
+    "ctaPrimary": "Réserver ma séance découverte",
+    "ctaSecondary": "En savoir plus"
+  },
+  "aube": {
+    "hero": {
+      "alt": "Parents tenant leur bébé dans les bras",
+      "badge": "Parentalité & Couple • Mère & Père",
+      "title": "La Famille en Renaissance",
+      "line1": "Quand un enfant naît, deux adultes renaissent.",
+      "line2": "Vous n'avez pas besoin d'être des parents parfaits.  Juste une équipe vraie.",
+      "scope": "Scope",
+      "prevention": "Prévention",
+      "contact": "Contact"
+    },
+    "cta": {
+      "book": "Réserver une séance de clarification",
+      "title": "Redonner de l’air à votre système familial",
+      "body": "Planifions une séance de clarification pour faire le point à deux : où vous en êtes, ce que chacun porte, et par où commencer pour alléger la tension."
+    },
+    "quiz": {
+      "kicker": "Où en est votre équipe ?",
+      "reset": "Refaire le test",
+      "q1": {
+        "question": "En ce moment, votre couple ressemble le plus à…",
+        "options": [
+          "Une équipe soudée, mais fatiguée",
+          "Une mini-entreprise très bien organisée",
+          "Deux colocataires qui gèrent le quotidien",
+          "Deux inconnus qui s’aiment mais ne se trouvent plus"
+        ]
+      },
+      "q2": {
+        "question": "Quand vous pensez à votre rôle de parent, vous sentez surtout…",
+        "options": [
+          "De la gratitude et un certain équilibre",
+          "Une pression de « bien faire » en permanence",
+          "Beaucoup d’amour mais aussi une grande fatigue",
+          "La peur de ne pas être assez, pour l’autre et pour l’enfant"
+        ]
+      },
+      "q3": {
+        "question": "Dans vos échanges de couple, il est surtout question de…",
+        "options": [
+          "Vos émotions et vos besoins autant que de l’organisation",
+          "Planning, tâches, comptes, rendez-vous",
+          "Les besoins de l’enfant, rarement des vôtres",
+          "Beaucoup de non-dits, parfois des tensions silencieuses"
+        ]
+      },
+      "results": {
+        "respire": {
+          "title": "Votre couple respire déjà, mais mérite de l’espace.",
+          "message": "La base est là : amour, présence, volonté. Un accompagnement peut vous aider à protéger cette qualité au milieu des tempêtes du quotidien."
+        },
+        "en-tension": {
+          "title": "Vous tenez bon, mais la tension se fait sentir.",
+          "message": "Vous sentez que quelque chose doit évoluer. C’est le moment idéal pour remettre le lien au centre et ne pas laisser la logistique prendre toute la place."
+        },
+        "en-apnee": {
+          "title": "Votre système est en apnée émotionnelle.",
+          "message": "Vous portez beaucoup, souvent en silence. Vous n’êtes pas seuls : il est temps de créer un espace pour déposer cela à deux, en sécurité."
+        }
+      }
+    },
+    "intro": {
+      "title": "Quand le couple devient une mini-entreprise",
+      "p1": "Une grossesse, une naissance, un post-partum… En apparence, tout tient. En réalité : nuits hachées, corps qui changent, identités qui se déplacent. Chacun fait « de son mieux », mais avec une fatigue de fond.",
+      "p2": {
+        "before": "Peu à peu, le couple passe de « comprendre l’autre » à « chercher qui a tort ». On interprète, on projette, on finit par accuser :",
+        "quotes": "« Tu ne m’aides jamais », « tu dramatises tout », « tu ne comprends rien »."
+      },
+      "p3": "Les nuits deviennent des terrains de reproches, les journées se vivent en mode autopilote. Le père peut se sentir en décalage, « en trop ou pas assez ». La mère peut se sentir piégée entre culpabilité et exigence. Et au milieu, un enfant qui absorbe l’atmosphère émotionnelle du foyer."
+    },
+    "parents": {
+      "dad": {
+        "title": "Le père en décalage",
+        "p": "Souvent perçu comme « soutien logistique », il peut se sentir à la fois essentiel et périphérique : utile financièrement, mais en retrait émotionnellement. Quand ses émotions ne trouvent pas de place, elles se transforment en retrait, irritabilité ou colère."
+      },
+      "mom": {
+        "title": "La mère qui se sent coincée",
+        "p": "Entre charge mentale, attentes sociales et exigences intérieures, elle peut osciller entre sur-contrôle et épuisement. Quand elle n’est pas entendue, le risque est de basculer dans des attaques, des reproches ou un mutisme protecteur qui abîme le lien."
+      }
+    },
+    "scope": {
+      "title": "Ce sur quoi nous travaillons, concrètement",
+      "p": "Clarifier ce que chacun vit, sécuriser l’espace de parole, sortir de la logique « qui a raison » pour revenir à « ce que nous traversons ». Nous travaillons sur les rôles, les attentes, la charge mentale, la communication et la capacité à se voir comme une équipe plutôt que deux adversaires.",
+      "items": [
+        "• Mettre à plat ce que chacun porte (émotions, peurs, fatigue)  • Nommer les décalages de rythme, de besoin, de style d’attachement",
+        "• Introduire une communication plus sécurisante  • Poser des limites et des attentes réalistes",
+        "• Utiliser la Communication Non-Violente pour parler sans accuser  • Prendre une perspective méta sur votre système familial",
+        "• Construire des routines d’hygiène relationnelle  • Distinguer ce qui relève du couple, de la parentalité, du passé"
+      ],
+      "note": "Ce travail ne remplace pas une thérapie de couple ou un suivi médical. Il structure votre manière de vous parler, de décider et d’ajuster votre organisation autour de l’arrivée d’un enfant."
+    },
+    "risks": {
+      "kicker": "Quand on laisse les tensions s’installer",
+      "title": "Ignorer ces signaux a un impact sur le couple, le parent et l’enfant.",
+      "p1": "À force de minimiser ce que chacun ressent, les discussions glissent de la recherche de compréhension vers la recherche de coupable. Les attaques remplacent les questions, les nuits deviennent des lieux de disputes, les journées se vivent en survie. Le père peut finir par se sentir à sa place nulle part, la mère comme enfermée dans un rôle qu’elle n’a pas choisi dans ces termes.",
+      "p2": "Sur la durée, ce terrain favorise un climat de conflits répétés, de retrait affectif, parfois de violence verbale ou de mépris. La fatigue chronique, l’anxiété, le sentiment d’être coincé dans un hamster wheel familial augmentent le risque d’épuisement parental et de rupture du lien.",
+      "note": {
+        "part1": "Si les tensions deviennent fréquentes, explosives, qu’il y a de la violence (verbale, psychique ou physique), des idées noires, des crises d’angoisse, ou une souffrance qui dure plusieurs semaines, il est essentiel de consulter ",
+        "bold": "un·e médecin, un·e psychologue ou un·e thérapeute de couple/famille",
+        "part2": ". Cet accompagnement est complémentaire et ne se substitue pas à un suivi spécialisé."
+      },
+      "signals": {
+        "title": "Signaux à surveiller",
+        "s1": "Nuits très perturbées, disputes nocturnes, réveils avec la boule au ventre.",
+        "s2": "Passer rapidement de l’incompréhension à l’accusation : « tu ne fais jamais… », « tu exagères toujours… ».",
+        "s3": "Retrait, évitement des conversations, chacun se replie dans son coin ou sur son écran.",
+        "s4": "Sentiment d’être « en trop » ou « piégé·e », impression que quoi que vous fassiez, ce n’est jamais suffisant.",
+        "footer": "Ce programme vise à intervenir avant le point de rupture, en redonnant des outils de lecture, de communication et de décision au sein du système familial."
+      }
+    },
+    "beforeAfter": {
+      "before": "Avant",
+      "after": "Après",
+      "beforeList": [
+        "Dialogues centrés surtout sur la logistique, les tâches et les reproches",
+        "Chacun s'épuise dans son rôle, sans se sentir vraiment reconnu ni entendu",
+        "Beaucoup d'amour, mais un climat de tension qui s’installe dans le quotidien"
+      ],
+      "afterList": [
+        "Un langage commun pour parler de ce qui vous bouleverse, sans chercher un coupable",
+        "Le père reconnu comme présence affective, pas seulement support matériel",
+        "La mère autorisée à être vulnérable, accompagnée et aimée pour ce qu'elle est",
+        "Un foyer où les adultes ont le droit d'être humains, pas parfaits"
+      ]
+    },
+    "testimonial": {
+      "quote": "« On croyait qu'il fallait juste tenir. Aujourd'hui, on a appris à se reparler, pas seulement à s'organiser. On se sent à nouveau équipe, pas seulement parents. »",
+      "name": "Sara & Youssef, parents d’un bébé de 8 mois",
+      "role": "Accompagnement de couple & parentalité",
+      "alt": "Couple accompagné"
+    }
+  },
+  "about": {
+    "header": {
+      "title": "La Femme Derrière Mind'UP"
+    },
+    "betweenWorlds": {
+      "title": "Entre les Mondes",
+      "p1": "Marocaine de naissance et de cœur, cette terre d'âme et de sens. Allemande de nationalité, d'éducation, de discipline et de vision. Affinée par l'élégance du verbe français.",
+      "p2": "J'ai grandi et vécu entre des univers totalement différents, entre la chaleur méditerranéenne et la rigueur germanique. Je comprends ce que c'est que de vivre entre plusieurs mondes; d'être différente et de chercher son centre... Cette rareté est mon atout; tu bénéficies de l'excellence académique et méthodologique européennes adaptées avec respect à ton identité et à ta culture.",
+      "imageAlt": "Paysage méditerranéen moderne"
+    },
+    "pro": {
+      "tagline": "Et puis, le parcour professionnel...",
+      "cards": {
+        "cert": {
+          "title": "Certifications",
+          "items": [
+            "Business Coach ICF & EN ISO/IEC 17024",
+            "change consultant & trainer ICF & EN ISO/IEC 17024",
+            "Coaching Systémique",
+            "Change Management",
+            "Formatrice Accréditée"
+          ]
+        },
+        "academic": {
+          "title": "Excellence Académique",
+          "items": [
+            "Graduating twice",
+            "Business International & Intercultural studies",
+            "Business Administration",
+            "Economics"
+          ]
+        },
+        "expertise": {
+          "title": "Expertise",
+          "items": [
+            "Coaching Systémique, psychologique",
+            "Founder and CEO",
+            "Leadership Interculturel Europe/MENA",
+            "New work and Scrum for Sales specialist "
+          ]
+        }
+      },
+      "footer": "Une alliance d'excellence académique et d'expérience vécue"
+    },
+    "woman": {
+      "imageAlt": "Sanaa Ait Balla - La Femme derrière Mind'UP",
+      "title": "Avant tout, je suis la femme",
+      "opening": {
+        "line1": "Avant les enfants, avant les projets, avant le bruit,",
+        "line2": "avant les rôles.",
+        "line3": "Je suis moi. La femme.",
+        "line4": "Entière. Vivante. Assez."
+      },
+      "quote": {
+        "p1": "Pas parce que je donne, ni parce que je réussis.",
+        "p2": "Mais simplement",
+        "p3": "parce que je suis."
+      },
+      "mother": {
+        "title": "La Maman",
+        "p1": {
+          "highlight": "Trois naissances.",
+          "rest": "Trois tempêtes douces. Et trois versions de moi-même que j'ai appris à aimer à nouveau."
+        }
+      },
+      "spouse": {
+        "title": "L'Épouse",
+        "p1": {
+          "part1": "Pas parfaite.",
+          "part2": "Mais vraie.",
+          "part3": "Aimante, vulnérable, résistante."
+        },
+        "p2": "L'intimité qui change. Les rendez-vous qu'on ne prend plus. La tendresse silencieuse, parfois fragile, mais vivante."
+      }
+    },
+    "alchemy": {
+      "title": "L'Alchimie du « Trop »",
+      "p1": {
+        "part1": "J'ai longtemps cru qu'il fallait choisir. Être la mère ou la femme de carrière. L'une ou l'autre.",
+        "part2": "Comme si l'âme pouvait se diviser.",
+        "part3": "Mais la vérité, douce et implacable, c'est qu'on ne choisit pas.",
+        "part4": "On tient tout. On devient tout.",
+        "part5": "On s'ajuste, on glisse, on tient bon. Comme l'eau qui épouse la forme de chaque vase sans jamais perdre sa nature profonde."
+      },
+      "p2": {
+        "part1": "J'ai choisi que mes chemins soient aussi multiples que mes vérités. Refusé de me réduire à une fonction, à un cadre, à une définition.",
+        "part2": "Car comment contenir l'océan dans un verre ?",
+        "part3": "J'ai transformé ce que l'on appelait",
+        "part4": "trop",
+        "part5": "— trop sensible, trop engagée, trop complexe — en excellence vivante."
+      },
+      "p3": "Car ce « trop » était en réalité ma signature. L'empreinte unique de mon passage sur cette terre.",
+      "p4": {
+        "part1": "Je suis devenue tisseuse en traversant moi-même les frontières invisibles... mon âme conjuguant mille nuances.",
+        "part2": "Apprenant à marier la flexibilité de l'âme orientale avec la structure du fonctionnement occidental."
+      },
+      "quote": {
+        "p1": "Je ne t'apporterai pas seulement des outils froids et techniques... et qui en a ramené une carte tracée à l'encre du cœur pour te guider vers ta propre légende.",
+        "p2": ""
+      },
+      "p5": "Mon approche est unique car elle allie l'excellence académique à l'humilité de l'expérience vécue, la rigueur méthodologique à la chaleur de l'âme."
+    },
+    "readMore": "Lire plus",
+    "readLess": "Lire moins",
+    "credentials": [
+      "Doubles diplômes en Business International & Études Interculturelles",
+      "Économie Internationale et Business Administration",
+      "Business Coach Certifiée (ICF, ISO 17024)",
+      "Spécialiste en Coaching Systémique, Interculturel et PNL",
+      "Consultante et formatrice accréditée en Change Management"
+    ],
+    "identity": [
+      {
+        "title": "La Femme",
+        "content": "Avant tout. Avant les enfants, avant les projets, avant le bruit, avant les rôles. Entière. Vivante. Assez. Pas parce que je donne, ni parce que je réussis. Mais simplement parce que je suis."
+      },
+      {
+        "title": "La Maman",
+        "content": "Trois naissances. Trois tempêtes douces. Et trois versions de moi-même que j'ai appris à aimer à nouveau."
+      },
+      {
+        "title": "L'Épouse",
+        "content": "Pas parfaite. Mais vraie. Aimante, blessable, résistante. Toujours en train d'apprendre ce que ça veut dire d'aimer à deux quand on devient trois, puis quatre, puis cinq."
+      },
+      {
+        "title": "La Professionnelle",
+        "content": "Celle qui pense en systèmes, qui structure, qui décide. Fondatrice de ma propre structure de consulting en transformation, en New Work et en business interculturelle entre l'Europe et le monde MENA."
+      }
+    ]
+  },
+  "ancrage": {
+    "hero": {
+      "alt": "Pont entre différents mondes culturels",
+      "badge": "Interculturalité • Étudiants, parents, leaders",
+      "title": "Les Tisserands de Mondes",
+      "line1": "Vous n’êtes pas « entre deux chaises ». Vous êtes un pont vivant entre des mondes.",
+      "line2": "Quand vous vous habitez vraiment, vous êtes chez vous partout.",
+      "scope": "Scope",
+      "prevention": "Prévention",
+      "contact": "Contact"
+    },
+    "cta": {
+      "primary": "Commencer le voyage",
+      "title": "Faire de votre entre-deux un territoire à part entière",
+      "body": "Planifions une séance de clarification pour relire votre parcours, vos loyautés et vos choix actuels, et poser les premières briques d’un ancrage qui vous ressemble."
+    },
+    "quiz": {
+      "kicker": "Où en est votre sentiment d’appartenance ?",
+      "progress": "Question {{n}} / {{total}}",
+      "yes": "Oui",
+      "no": "Non",
+      "reset": "Refaire le test",
+      "q1": "Avez-vous déjà eu le sentiment d’être « de trop » dans un pays ou un groupe ?",
+      "q2": "Adaptez-vous souvent votre manière de parler ou de vous comporter selon le contexte (famille, pays, entreprise) ?",
+      "q3": "Vous arrive-t-il de vous sentir étranger·ère même parmi les vôtres ?",
+      "result": {
+        "title": "Votre carte intérieure commence ici",
+        "high": "Votre vécu interculturel est riche et parfois lourd à porter. Cet espace peut vous aider à transformer ce poids en ressource structurée.",
+        "low": "Vous êtes déjà sur un chemin d’équilibre. Un accompagnement peut vous permettre de nommer plus finement vos codes et d’en faire un atout conscient.",
+        "cta": "Explorer mon parcours"
+      },
+      "cta": "Explorer mon parcours"
+    },
+    "intro": {
+      "title": "Quand on vit entre plusieurs mondes",
+      "p1": "Retour au pays après des années ailleurs, installation dans un nouveau pays, poste de responsabilité dans une équipe internationale, études loin de la famille… Sur le papier, c’est une trajectoire riche. Dans le vécu, c’est parfois une fatigue permanente à devoir « changer de version de soi » selon le contexte.",
+      "p2": "Les codes implicites, les non-dits, les attentes familiales, religieuses ou sociales ne sont pas les mêmes d’un monde à l’autre. Quand tout cela n’est pas nommé, on peut se sentir en décalage partout : trop ceci ici, pas assez cela là-bas. Ni totalement d’ici, ni complètement de là-bas.",
+      "p3": {
+        "before": "Étudiant, parent, responsable d’équipe ou entrepreneur·e : la question qui revient souvent est :",
+        "quote": "« Comment être cohérent·e avec moi-même sans trahir aucun de mes mondes ? »"
+      }
+    },
+    "scope": {
+      "title": "Ce sur quoi nous travaillons, concrètement",
+      "p": "L’objectif est de faire de votre « entre-mondes » un atout identitaire et professionnel, plutôt qu’une source de doute ou d’épuisement. Nous travaillons sur la manière dont vous habitez votre histoire, vos codes et votre place dans chaque contexte.",
+      "items": [
+        "• Cartographier votre trajectoire (timeline) : pays, études, ruptures, moments clés  • Identifier les loyautés invisibles (famille, culture, religion, entreprise)",
+        "• Comprendre les codes implicites (ce qui se dit, ce qui ne se dit pas)  • Travailler les do’s & don’ts relationnels dans vos différents environnements",
+        "• Développer une posture d’alignement interpersonnel : respect mutuel, clarté, limites  • Ajuster votre communication dans les contextes interculturels (famille, business, équipes)",
+        "• Transformer la sensation d’« être de trop » en compétence stratégique  • Clarifier vos décisions (rester, partir, revenir) à partir de vous, pas seulement des pressions externes"
+      ],
+      "note": "Cet accompagnement n’est pas une thérapie, mais un espace structuré de réflexion et de décision pour relire votre parcours, vos appartenances et vos choix de vie à travers une grille systémique et interculturelle."
+    },
+    "risks": {
+      "kicker": "Quand on ne met pas de mots sur l’entre-deux",
+      "title": "Ignorer cette complexité a un impact sur votre identité et vos relations.",
+      "p1": "Quand les non-dits s’accumulent, on peut finir par se sentir en décalage partout : pas assez « local », trop « étranger », ou l’inverse. On suradapte son langage, sa posture, ses décisions. À force, le corps et le psychisme paient le prix : fatigue d’adaptation, sentiment d’imposture, isolement relationnel, conflits récurrents dans l’équipe ou la famille.",
+      "p2": "Dans un contexte professionnel, les malentendus interculturels non travaillés peuvent dégénérer en tensions, malveillance perçue, baisse de confiance et de performance. Dans la sphère privée, cela peut nourrir des conflits de loyauté, des ruptures de lien ou un retrait silencieux où chacun se sent incompris.",
+      "note": {
+        "part1": "Si vous ressentez une souffrance intense ou durable (perte de sens, symptômes anxieux importants, idées noires, isolement marqué), il est essentiel de consulter ",
+        "bold": "un·e médecin, un·e psychologue ou un·e autre professionnel·le de la santé mentale",
+        "part2": ". Cet accompagnement se situe en complémentarité et ne remplace pas un suivi spécialisé."
+      },
+      "signals": {
+        "title": "Signaux à surveiller",
+        "s1": "Sentiment récurrent de ne jamais être « à votre place » dans aucun contexte, même familier.",
+        "s2": "Fatigue d’adaptation constante : changer de codes, de ton, de rôle selon la pièce ou la réunion.",
+        "s3": "Tensions ou malentendus répétés dans l’équipe, avec des collègues d’autres cultures ou avec la famille restée au pays.",
+        "s4": "Difficulté à prendre des décisions (partir, rester, revenir) par peur de décevoir un « camp » ou l’autre.",
+        "footer": "Le travail proposé vise à nommer ces dynamiques, à vous donner une grille de lecture et à transformer votre complexité en boussole plutôt qu’en source de confusion."
+      }
+    },
+    "beforeAfter": {
+      "before": "Avant",
+      "after": "Après",
+      "beforeList": [
+        "Sentiment d’être « entre deux mondes » sans se sentir pleinement autorisé à l’un ou l’autre.",
+        "Décisions prises surtout pour correspondre aux attentes extérieures (famille, pays, entreprise).",
+        "Communication réactive : malentendus, sous-entendus, conflits larvés dans la famille ou les équipes."
+      ],
+      "afterList": [
+        "Sentiment d’être chez vous d’abord en vous, quel que soit le pays ou le contexte.",
+        "Capacité à lire les codes et à clarifier les non-dits avec plus de calme et de précision.",
+        "Interculturalité vécue comme un atout : leadership, négociation, projets entre mondes."
+      ]
+    },
+    "testimonial": {
+      "quote": "« J’avais l’impression de devoir choisir entre mes mondes. Aujourd’hui, je sais les faire dialoguer. Je me sens moins en déficit, plus en responsabilité de mon propre parcours. »",
+      "name": "Lina, 34 ans, entre Casablanca et Berlin",
+      "role": "Accompagnement interculturel & leadership",
+      "alt": "Portrait d’une personne vivant entre plusieurs pays"
+    }
+  },
+  "testimonials": {
+    "title": "Elles Ont Osé, Elles Témoignent",
+    "subtitle": "Des transformations authentiques, des vies changées",
+    "prev": "Témoignage précédent",
+    "next": "Témoignage suivant",
+    "dot": "Aller au témoignage {{index}}",
+    "ctaTitle": "Ta transformation t'attend",
+    "ctaBody": "Rejoignes ces femmes courageuses qui ont choisi de se transformer. ton histoire commence par une conversation.",
+    "ctaButton": "Écrire ma propre histoire de transformation",
+    "items": [
+      {
+        "name": "Marion M.",
+        "role": "Directrice Marketing",
+        "location": "France",
+        "category": "business",
+        "quote": "J'ai appris à décider depuis un endroit calme en moi. Les résultats ont suivi naturellement."
+      },
+      {
+        "name": "Salma A.",
+        "role": "Fondatrice",
+        "location": "Maroc",
+        "category": "leadership",
+        "quote": "Sanaa m'a offert un espace sans jugement où je pouvais enfin respirer et choisir."
+      },
+      {
+        "name": "Gabi K.",
+        "role": "femme au foyer",
+        "location": "Eppingen",
+        "category": "personal",
+        "quote": "Je me sentais éparpillée. Nous avons clarifié l'essentiel. Aujourd'hui, je me sens entière."
+      },
+      {
+        "name": "Amany R.",
+        "role": "Maman & Cheffe de Projet",
+        "location": "Dubai",
+        "category": "maternity",
+        "quote": "Une écoute fine et une méthode douce. J'ai retrouvé mon rythme et ma voix."
+      }
+    ]
+  },
+  "investment": {
+    "imageAlt": "Élégance intemporelle",
+    "title": "Là où tout commence",
+    "tagline": "VOTRE INVESTISSEMENT LE PLUS SENSÉ",
+    "p1": "Certains investissements définissent non seulement votre succès, mais votre légende. Chaque Homme, chaque histoire, chaque culture mérite un accompagnement sur mesure qui lui permet de remettre son monde discret en ordre.",
+    "p2": "Cette transformation, elle, vous suivra dans chaque pièce où vous entrez,",
+    "p3": "Chaque décision que vous prenez,chaque regard que vous posez sur votre reflet.",
+    "p4_line1": "Il ne s‘agit ni d‘une transformation artificielle, ni d’une opération esthétique de plus.",
+    "p4_line2": "Mais le geste précis de rassembler ton monde intérieur, de remettre ton monde discret en ordre.",
+    "p5": "Le geste précis digne d´une pièce unique .",
+    "reveal_label": "La révélation",
+    "reveal_title": "Ce chef-d'œuvre … c'est TOI.",
+    "reveal_p1": "Le chef-d'œuvre rare au centre de la pièce.",
+    "reveal_p2": "L'œuvre dont la simple présence transforme l'espace.",
+    "reveal_p3": "Il ne s'entretient pas avec des paillettes. Il se restaure avec une expertise rare.",
+    "reveal_note": "Mind'Up est ce soin-là.",
+    "pricing_from": "À partir de",
+    "region_europe": "Europe*",
+    "region_morocco": "Maroc*",
+    "region_gcc": "GCC",
+    "region_gcc_price": "285€",
+    "per_session": " ",
+    "note_inline": "",
+    "note_foot": "*Des programmes spécifiques ou immersifs peuvent être envisagés sur demande (accompagnement de transitions, projets professionnels, matrescence, etc.)* le prix est valide pour les sessions privéss sans professionelles .",
+    "cta": "Réserve ta conversation d'exploration (30 min offerte)",
+    "cta_note": ""
+  },
+  "firststep": {
+    "title1": "TON PREMIER PAS",
+    "title2": "N'EST PAS UN ENGAGEMENT.",
+    "subtitle": "C'est une Reconnaissance.",
+    "text1": "Si tes yeux ont ralenti sur ces lignes,Si ces mots résonnent en toi et Si ta respiration s'est faite plus calme... ...",
+    "text2": "c'est que quelque chose en toi sait déjà.",
+    "quote": "Ce n'est pas un hasard.C'est une rencontre..",
+    "cta": "Réserves ton entretien de découverte Mind'Up",
+    "note": "Mon calendrier est délibérément limité."
+  },
+  "privilege": {
+    "title": "À Qui Revient Ce Privilège ? ",
+    "text1": "À celle qui sent qu'elle est à l'aube d'un nouveau chapitre, mais qui ne trouve pas les mots pour l'écrire.",
+    "text2": "À celle qui a tout essayé : les livres, les retraites, les conseils bienveillants. Mais qui cherche encore cette clé qui ouvre la porte entre ses mondes intérieurs.",
+    "text3": "À celle qui est prête à investir dans l'infrastructure invisible de sa vie : Ces fondations si solides que même les tempêtes deviennent chorégraphie."
+  },
+  "contact": {
+    "title": "Chaque rencontre commence par une conversation. ",
+    "subtitle": "Écris-moi en confiance.",
+    "formTitle": "Écris-moi en confiance.",
+    "labels": {
+      "name": "Nom complet *",
+      "email": "Email *",
+      "phone": "Téléphone",
+      "language": "Langue préférée *",
+      "sessionType": "Type d'accompagnement souhaité",
+      "subject": "Sujet",
+      "message": "Message *"
+    },
+    "placeholders": {
+      "name": "Ton nom complet",
+      "email": "Ton@email.com",
+      "phone": "folgt",
+      "language": "Choisir une langue",
+      "sessionType": "Sélectionner un domaine",
+      "subject": "Résumé de ta demande",
+      "message": "Partages-moi ce qui t'amène ici aujourd'hui..."
+    },
+    "options": {
+      "fr": "Français",
+      "de": "Deutsch",
+      "ar": "العربية"
+    },
+    "sessions": {
+      "personal": "Accompagnement Personnel",
+      "maternity": "Maternité & Post-Partum",
+      "business": "Business Coaching",
+      "unsure": "Je ne suis pas sûre"
+    },
+    "submit": "Envoyer ma demande",
+    "thanks": "Merci. Votre message a bien été transmis.",
+    "responseTitle": "Réponse sous 48h",
+    "responseText": "Je prends le temps de lire chaque message personnellement .",
+    "directTitle": "Contact Direct",
+    "modalitiesTitle": "Modalités de Consultation",
+    "languagesTitle": "Langues Pratiquées",
+    "intercultural": "Communication interculturelle",
+    "ctaTitle": "Tu mérites d'être vue, entendue, comprise dans toute ta complexité magnifique.",
+    "ctaText": "Le voyage de mille kilomètres commence par un premier pas. Le tien commence par cette conversation.",
+    "ctaButton": "Réserver maintenant"
+  },
+  "footer": {
+    "brand": {
+      "name": "Mind'UP",
+      "byline": "BY SANAA AIT BALLA",
+      "tagline": "Ta Transformation Commence Ici. Tu mérites d'être vue, entendue, comprise dans toute ta complexité magnifique.",
+      "badge": "Coaching Interculturel Professionnel"
+    },
+    "headings": {
+      "services": "Services",
+      "about": "À Propos",
+      "contact": "Contact",
+      "legal": "Informations Légales"
+    },
+    "links": {
+      "services": [
+        "Accompagnement Personnel",
+        "Maternité & Post-Partum",
+        "Business Coaching",
+        "Séance Découverte"
+      ],
+      "about": [
+        "Mon Approche",
+        "À Propos",
+        "Témoignages",
+        "Investissement"
+      ],
+      "legal": [
+        "Impressum",
+        "Datenschutz",
+        "Conditions Générales",
+        "Droit de Rétractation",
+        "Politique des Cookies",
+        "Déontologie ICF"
+      ]
+    },
+    "contact": {
+      "email": "contact@mindup-coaching.com",
+      "phone": "folgt",
+      "locations": "FR • DE • MAR"
+    },
+    "cta": {
+      "title": "Prête à Commencer ton Voyage ?",
+      "text": "Offres-toi ce luxe accessible : celui de te retrouver, de te réinventer et de te révéler.",
+      "button": "Réserver Ma Séance Découverte Gratuite"
+    },
+    "bottom": {
+      "copyright": "© 2024 Mind'UP by Sanaa Ait Balla",
+      "icf": "Coaching Professionnel Certifié ICF",
+      "rights": "Tous droits réservés",
+      "backToTop": "Retour en haut"
+    },
+    "finalMessage": "« Ce site n'est pas une simple vitrine. C'est une expérience. C'est la main douce posée sur l'âme de la femme moderne, un guide pour celle qui est prête à cesser de porter le monde pour, enfin, commencer à le danser. »"
+  },
+  "faq": {
+    "kicker": "Questions fréquentes",
+    "s1": {
+      "title": "Quelle est la différence entre coaching et thérapie ?",
+      "body": "Le coaching se concentre sur l'atteinte d'objectifs futurs et le développement de ton potentiel, tandis que la thérapie traite principalement les blessures du passé. Mon approche coaching t'aide à créer la vie que tu souhaites en partant de tes ressources actuelles."
+    },
+    "s2": {
+      "title": "Pourquoi choisir un coaching interculturel spécialisé ?",
+      "body": "Parce que ta réalité multiculturelle est une richesse, pas un obstacle. Je comprends intimement les défis spécifiques aux femmes qui naviguent entre plusieurs cultures, langues et systèmes de valeurs. Cette expertise unique permet un accompagnement authentique et profond."
+    },
+    "s3": {
+      "title": "Comment trouver le bon allié ?",
+      "body": "Il doit avoir l'humilité de ne pas connaître ta vie mieux que toi, mais l'expertise pour en déverrouiller le potentiel. Il doit comprendre les non-dits de ta culture, le poids d'un regard, la valeur d'un silence. Il doit allier la rigueur d'une méthode à la chaleur d'un cœur qui comprend."
+    },
+    "s4": {
+      "title": "Combien de séances sont généralement nécessaires ?",
+      "body": "Cela dépend entièrement de tes objectifs et de ton rythme. En général, un accompagnement efficace demande 6 à 10 séances, espacées de 2 à 3 semaines pour permettre une intégration réelle. Certaines transformations se font plus vite, d'autres demandent plus de temps — on s'adapte à ta réalité."
+    },
+    "prev": "Précédent",
+    "next": "Suivant"
+  }
+}

@@ -1,0 +1,912 @@
+{
+  "nav": {
+    "home": "Start",
+    "vision": "Vision & Methode",
+    "domains": "Schwerpunkte",
+    "about": "Über mich",
+    "investment": "Investition",
+    "contact": "Kontakt",
+    "cta": "Kennenlern-Session"
+  },
+  "hero": {
+    "title1": "Mind'UP von Sanaa Ait Balla",
+    "title2": "Du bist nicht die Rolle, die Du spielst.",
+    "subtitle": "Zwischen Tradition und Ambition, zwischen Schweigen und Pflicht: Finde den Raum, in dem Dein Herz die Masken ablegt, atmet – und sich entfaltet.",
+    "cta1": "Starte Deine Reise",
+    "cta2": "Methode entdecken",
+    "slide2_title": "Wenn alle meinen,Du hast alles im Griff...nur Du spürst etwas anderes.",
+    "slide2_subtitle": "Systemisches Coaching & psychologische Begleitung, die den ganzen Menschen würdigt – Frau wie Mann –, frei von Erwartungen, die einengen.",
+    "slide2_cta": "Die Methode entdecken"
+  },
+  "recognition": {
+    "title": "Der Mensch hinter der Rolle",
+    "subtitle": "Für Männer, die Leistung über Zugehörigkeit stellen. Für Frauen, die Anerkennung mit Selbstwert verwechseln.",
+    "p1": "Du bist intelligent, organisiert, managst dein Leben wie ein Projekt: Beruf, Familie, Termine, Beziehungen...Viele Rollen und ein Nervensystem.Und trotzdem, wenn es still wird...",
+    "p2": "Fühlst du manchmal diese Leere „Ich funktioniere, aber ich lebe kaum.“„Ich gebe alles aber spüre mich immer weniger Und dann kommt es : Wer bin ich, wenn ich nichts leisten muss?",
+    "p3": "Erschöpfung ist selten nur Müdigkeit. Oft ist es das Ungesagte, die ständige Anpassung, der Kampf um »richtig«. Hier darfst Du ablegen, sortieren und neu wählen.",
+    "quote": "Genau hier setzt Mind'UP an.",
+    "mindupDefinition": "Unsere Felder: Rückweg zu Dir",
+    "mindupDescription": "Kein Schnellprogramm. Wir arbeiten am System hinter Deinen Mustern – entlang dreier Schwerpunkte:",
+    "harmonyQuote": "Individuum: »Mehr Leichtigkeit im Alltag« – Klarheit, Selbstrespekt, ruhige Präsenz.",
+    "revolutionQuote": "Paar: »Weg vom Rollenkrieg« – weniger Logistik, mehr Verbundenheit.",
+    "humanityStatement": "Elternschaft: »Projekt Familie« – sicherer Raum für Überforderung, Ideale und Nähe.",
+    "previewTitle": "Systemisch denken, ganzheitlich leben",
+    "previewP1": "Du bist kein isoliertes Wesen. Du bist Teil von Systemen; Familie, Arbeit, Gesellschaft. Im systemischen Coaching analysieren wir die Dynamiken, die dich prägen, und finden die Stellschrauben, die dich wirklich bewegen.",
+    "previewP2": "Hier darfst du die Rüstung ablegen. Und wir ordnen Selbstfürsorge neu: weniger Reaktion, mehr bewusste Führung. Vertraulich, psychologisch fundiert, systemisch klar.",
+    "previewTitle1": "Ich architekti­niere Mind'UP",
+    "previewP11": "Harmonie entsteht, wenn zwei Ganze einander wählen – nicht wenn Hälften sich reparieren.",
+    "previewP22": "Wir ehren das Menschliche in Dir – mit Deinen feinen Brüchen und Deiner echten Stärke.",
+    "cta": "Kennenlern-Session buchen"
+  },
+  "whychoose": {
+    "title": "Verstehen geht vor Verändern, für Nachhaltigen Wandel.",
+    "transition": "Meine Methodik.",
+    "kicker": "Unser Blick: der Mensch im Zentrum",
+    "narr": {
+      "p1": "Meine Methode vereint drei Tiefenebenen zu einem präzisen Ganzen: systemische Lesart Deiner Lebensökologie, pragmatische psychologische Tiefe und interkulturelles Decoding. So werden unausgesprochene Regeln, innere Spannungen und blinde Flecken zu einer klaren Kompassnadel.",
+      "p2": "Ich helfe dir, dich frei zu bewegen – zwischen Leistung und Emotion, Struktur und Freiheit, Pflicht und Sinn. Mit mir profitierst du von der Exzellenz deutscher Standards (ICF, ISO 17024), kombiniert mit der Weichheit orientalischer Empathie.",
+      "li1": "Zwischen Leistung und Emotion",
+      "li2": "Zwischen Struktur und Freiheit",
+      "li3": "Zwischen Pflicht und Sinn"
+    },
+    "coachImgAlt": "Coaching – Präsenz & Klarheit",
+    "carousel": {
+      "title": "Auf einen Blick"
+    },
+    "card": {
+      "method": {
+        "badge": "Einfach • Tief • Strukturiert",
+        "title": "Meine Methodik",
+        "i1": "Du musst nicht alles wissen oder »schon alles versucht« haben. Es reicht: Dein Commitment, der Wunsch nach Klarheit und der Mut, echt zu sein.",
+        "i2": "Ich bringe den Exzellenz-Rahmen mit: anspruchsvolle Standards (ICF, ISO 17024) und eine zuhörende Haltung, die auch Zwischentöne hört.",
+        "listTitle": "Was Du bekommst",
+        "l1": "Profession und Vertraulichkeit: Ethik, Klarheit, gemeinsame Ziele.",
+        "l2": "Systemblick: Du bist nie isoliert – wir betrachten Familie, Arbeit, Kultur.",
+        "l3": "Angewandte Psychologie: Emotionen, Überzeugungen, Verhalten – für konkrete Schritte.",
+        "l4": "Interkulturelles Ohr: die Sprache Deines Herzens und Deiner Geschichte."
+      },
+      "process": {
+        "badge": "Mind'UP-Prozess",
+        "title": "Vom Impuls zur Verkörperung",
+        "s1": "Wagen – der erste Schritt.",
+        "s2": "Verstehen – Muster und echte Bedürfnisse sichtbar machen.",
+        "s3": "Verändern – neue, passende Antworten wählen.",
+        "s4": "Verkörpern – alltagstauglich verankern.",
+        "note": "Keine Schablonen. Deine Antworten sind da – wir machen sie hörbar."
+      },
+      "tools": {
+        "badge": "Tools & Ansätze",
+        "title": "Klar, wirksam, ohne Jargon",
+        "l1": "Glaubenssätze reframen & mentale Hygiene",
+        "l2": "Biografie lesen & Wiederholungen erkennen",
+        "l3": "Innere Anteile & Konflikte integrieren",
+        "l4": "Systemische Fragen & Entscheidungsklarheit",
+        "l5": "Ziele schärfen & in Bewegung kommen",
+        "l6": "Ruhige Kommunikation & Stressregulation"
+      }
+    },
+    "quiz": {
+      "title": "Wo startest Du? 30-Sekunden-Check-in",
+      "q1": "Ich bin für alle da – nur selten für mich.",
+      "q2": "Ich bin müde vom »stark« und »fehlerlos« sein.",
+      "q3": "Ich weiß, es muss sich etwas ändern – mir fehlt das Wort dafür.",
+      "q4": "Ich kenne mich vor allem über Rollen; mein echtes Wollen bleibt diffus.",
+      "score": "Score"
+    },
+    "signal": {
+      "green": "Inneres Signal: ruhig",
+      "amber": "Inneres Signal: hinspüren",
+      "red": "Inneres Signal: prioritär"
+    },
+    "cta": "Meine Kennenlern-Session buchen"
+  },
+  "testimonials": {
+    "title": "Sie haben Mut gewählt – ihre Stimmen",
+    "subtitle": "Echte Veränderungen, klarere Schritte, ruhigeres Herz",
+    "ctaTitle": "Dein Weg zu mehr Kohärenz beginnt hier",
+    "ctaSubtitle": "Schließ Dich Frauen an, die Klarheit gewählt haben. Jede große Geschichte beginnt mit einem ehrlichen Gespräch.",
+    "ctaButton": "Schreib Deine Geschichte",
+    "items": {
+      "0": {
+        "quote": "Früher war innen alles laut. Heute weiß ich, wo ich stehe – und wo ich ruhe. Meine Entscheidungen sind leiser geworden. Und stärker.",
+        "name": "Mariam",
+        "role": "PR-Managerin",
+        "location": "Doha"
+      },
+      "1": {
+        "quote": "Ich höre auf, es allen recht zu machen. Ein sanftes Nein – und ehrliche Ja’s. Mein Tag passt wieder zu mir.",
+        "name": "Noura",
+        "role": "Teamlead",
+        "location": "Dubai"
+      },
+      "2": {
+        "quote": "Nach wenigen Sessions spricht meine innere Stimme klarer. Die Vergangenheit hält mich nicht mehr fest – ich wähle aus mir heraus.",
+        "name": "Sara",
+        "role": "Gründerin",
+        "location": "Abu Dhabi"
+      }
+    }
+  },
+  "contact": {
+    "title": "Hier beginnt der Weg",
+    "subtitle": "Gönn Dir stille Qualität: ein sicherer Raum, der Dich zu Dir zurückbringt.",
+    "formTitle": "Deine kostenfreie Kennenlern-Session buchen",
+    "labels": {
+      "name": "Vollständiger Name *",
+      "email": "E-Mail *",
+      "phone": "Telefon",
+      "language": "Bevorzugte Sprache *",
+      "sessionType": "Art der Begleitung",
+      "subject": "Thema",
+      "message": "Nachricht *"
+    },
+    "placeholders": {
+      "name": "Dein Name",
+      "email": "name@example.com",
+      "phone": "+974 / +971 …",
+      "language": "Sprache wählen",
+      "sessionType": "Bereich wählen",
+      "subject": "Worüber sollen wir sprechen?",
+      "message": "Was beschäftigt Dich? Was soll sich verändern?"
+    },
+    "options": {
+      "fr": "Français",
+      "de": "Deutsch",
+      "ar": "العربية"
+    },
+    "sessions": {
+      "personal": "Persönliche Begleitung",
+      "maternity": "Mutterschaft & Postpartum",
+      "business": "Business Coaching",
+      "unsure": "Noch unsicher"
+    },
+    "submit": "Anfrage senden",
+    "thanks": "Danke – Deine Nachricht ist angekommen.",
+    "responseTitle": "Antwort innerhalb von 24 Stunden",
+    "responseText": "Ich lese jede Nachricht sorgfältig – mit fachlichem Blick und menschlichem Ton.",
+    "directTitle": "Direkter Kontakt",
+    "modalitiesTitle": "Formate",
+    "languagesTitle": "Sprachen",
+    "intercultural": "Weit geöffnete, interkulturelle Kommunikation",
+    "ctaTitle": "Deine Geschichte darf gesehen und gehört werden.",
+    "ctaText": "Die längste Reise beginnt mit einem Schritt. Dein Schritt ist eine kurze Nachricht – und eine geöffnete Tür.",
+    "ctaButton": "Jetzt buchen"
+  },
+  "about": {
+    "header": {
+      "title": "Die Frau hinter Mind'UP"
+    },
+    "betweenWorlds": {
+      "title": "Zwischen zwei Welten – ein Herz",
+      "p1": "Marokko hat mir Wärme und Sinn geschenkt. Deutschland Disziplin und Tiefe. Das Französische die Eleganz der Wahl des Wortes. Kein Lebenslauf – eine Signatur: Ost und West in einem Herz.",
+      "p2": "Ich habe gelernt, das Unausgesprochene zu lesen: zwischen Casablanca und Stuttgart, Pfefferminztee und präzise Pläne, Wärme der Begegnung und Leichtigkeit der Entscheidung. Darum spreche ich Deine Doppel-Sprache: Gefühl und Ergebnis.",
+      "imageAlt": "Zeitgenössische mediterrane Szene"
+    },
+    "pro": {
+      "tagline": "Und dann der Teil, der liefert – leise und sauber.",
+      "cards": {
+        "cert": {
+          "title": "Zertifizierungen",
+          "items": [
+            "Business Coach (ICF & EN ISO/IEC 17024)",
+            "Change-Beraterin & Trainerin (ICF & EN ISO/IEC 17024)",
+            "Systemisches Coaching",
+            "Change Management",
+            "Akkreditierte Trainerin"
+          ]
+        },
+        "academic": {
+          "title": "Akademische Basis",
+          "items": [
+            "Zwei Hochschulabschlüsse",
+            "International Business & Intercultural Studies",
+            "Business Administration",
+            "Economics"
+          ]
+        },
+        "expertise": {
+          "title": "Expertise",
+          "items": [
+            "Systemisches & psychologisches Coaching",
+            "Founder",
+            "Interkulturelle Führung (Europa/MENA)",
+            "New Work & Scrum für Sales-Teams"
+          ]
+        }
+      },
+      "footer": "Strukturierter Verstand, vom Leben gereifte Erfahrung."
+    },
+    "woman": {
+      "imageAlt": "Sanaa Ait Balla — die Frau hinter Mind'UP",
+      "title": "Vor allem: Frau.",
+      "opening": {
+        "line1": "Vor Projekten, Rollen und Lärm,",
+        "line2": "vor allen Titeln,",
+        "line3": "Ich bin ich.",
+        "line4": "Ganz. Lebendig. Genug."
+      },
+      "quote": {
+        "p1": "Nicht weil ich mehr gebe oder schneller siege,",
+        "p2": "sondern schlicht",
+        "p3": "weil ICH es bin."
+      },
+      "mother": {
+        "title": "Die Mutter",
+        "p1": {
+          "highlight": "Drei Geburten, ",
+          "rest": "drei stille Stürme und drei neue Versionen von mir, die ich liebe ohne es zu lernen."
+        }
+      },
+      "spouse": {
+        "title": "Die Partnerin",
+        "p1": {
+          "part1": "Nicht perfekt,",
+          "part2": "aber wahr.",
+          "part3": "Liebend, berührbar, lernend."
+        },
+        "p2": "Intimität, die sich wandelt. Dates, die wir neu entdecken. Zarte, lebendige Zuneigung."
+      }
+    },
+    "alchemy": {
+      "title": "Die Alchemie des »Zuviel«",
+      "p1": {
+        "part1": "Lange dachte ich: Entweder Mutter oder Karriere.",
+        "part2": "Als ließe sich eine Seele teilen.",
+        "part3": "Die Wahrheit: Wir müssen nicht wählen.",
+        "part4": "Wir halten vieles und wachsen daran.",
+        "part5": "Wie Wasser: formbar, ohne das Wesen zu verlieren."
+      },
+      "p2": {
+        "part1": "Ich habe mir Wege erlaubt, so vielfältig wie meine Wahrheiten.",
+        "part2": "Den Ozean in ein Glas? Unmöglich.",
+        "part3": "Was andere »zu viel« nannten,",
+        "part4": "... zu sensibel, zu engagiert, zu komplex...",
+        "part5": "wurde mein leiser Vorteil."
+      },
+      "p3": "Dieses »Zuviel« ist meine Signatur.",
+      "p4": {
+        "part1": "Ich überquerte unsichtbare Grenzen. Füße auf zwei Böden, Herz in drei Sprachen, Seele in tausend Nuancen.",
+        "part2": "Ich verbinde östliche Weichheit mit westlicher Struktur – für einen Raum, der Dir entspricht."
+      },
+      "quote": {
+        "p1": "Ich liefere nicht nur kalte Tools. Ich bringe gelebtes Verständnis – für Tränen und Lachen im selben Atemzug,",
+        "p2": "und eine Karte, geschrieben mit Herz – Richtung: Dein eigenes Licht."
+      },
+      "p5": "Ein klarer Methodenkern. Ein Herz, das Narben in Weisheit wandelt. Erfahrung, die beruhigt."
+    },
+    "readMore": "Mehr lesen",
+    "readLess": "Weniger",
+    "credentials": [
+      "Ausbildung & Praxis in Europa und GCC",
+      "Echte Business-Erfahrung & Entscheidungsarbeit",
+      "Internationale Zertifizierung mit menschlicher Note",
+      "Systemische & interkulturelle Tiefenlese",
+      "Wirksame Change-Programme mit messbarem Effekt"
+    ],
+    "identity": [
+      {
+        "title": "Die Frau",
+        "content": "Vor Kindern, Projekten, Lärm und Rollen. Ich bin ganz, lebendig, genug. Nicht weil ich mehr tue – weil ich bin."
+      },
+      {
+        "title": "Die Mutter",
+        "content": "Drei Geburten, die mich zart verwandelt haben. Drei neue Versionen – neu lieben gelernt."
+      },
+      {
+        "title": "Die Partnerin",
+        "content": "Wahr statt perfekt. Präsenz lernen, Grenzen sanft setzen, eine Beziehung, die mit uns wächst."
+      },
+      {
+        "title": "Die Professionelle",
+        "content": "Strukturierter Kopf, beruhigende Präsenz. Ich baue Systeme, begleite Wandel – für Räume, in denen Dein Herz gehört wird und Ergebnisse entstehen."
+      }
+    ]
+  },
+  "aube": {
+    "hero": {
+      "alt": "Eltern halten ihr Baby",
+      "badge": "Paar & Elternschaft • Mutter & Vater",
+      "title": "Familie im Neuanfang",
+      "line1": "Mit einem Kind werden zwei Erwachsene neu.",
+      "line2": "Perfekt müsst ihr nicht sein. Echt reicht – als Team.",
+      "scope": "Scope",
+      "prevention": "Prävention",
+      "contact": "Kontakt"
+    },
+    "cta": {
+      "book": "Gemeinsame Klärungs-Session buchen",
+      "title": "Eurem Familiensystem Luft geben",
+      "body": "Ruhige Bestandsaufnahme: Wo steht ihr? Was trägt jede:r? Womit entlasten wir zuerst?"
+    },
+    "quiz": {
+      "kicker": "Wo steht euer Team?",
+      "reset": "Test neu starten",
+      "q1": {
+        "question": "Eure Beziehung fühlt sich aktuell an wie …",
+        "options": [
+          "Ein eingespieltes Team – müde, aber verbunden",
+          "Eine perfekt organisierte Mini-Firma",
+          "Zwei Mitbewohner, die den Alltag managen",
+          "Zwei Liebende, die sich gerade nicht finden"
+        ]
+      },
+      "q2": {
+        "question": "An Elternschaft denkend, spürt ihr vor allem …",
+        "options": [
+          "Dankbarkeit und relative Balance",
+          "Druck, es ständig »richtig« zu machen",
+          "Viel Liebe – und große Müdigkeit",
+          "Angst, nicht zu genügen – für Partner:in und Kind"
+        ]
+      },
+      "q3": {
+        "question": "Worüber sprecht ihr meistens?",
+        "options": [
+          "Über Gefühle & Bedürfnisse – neben der Orga",
+          "Über Pläne, Aufgaben, Konten, Termine",
+          "Über Bedürfnisse des Kindes – eure selten",
+          "Über vieles nicht – stille Spannung"
+        ]
+      },
+      "results": {
+        "respire": {
+          "title": "Euer Paar atmet – verdient mehr Raum.",
+          "message": "Liebe, Präsenz, Wille sind da. Ein feiner Rahmen schützt Qualität im Sturm."
+        },
+        "en-tension": {
+          "title": "Ihr haltet durch – Spannung steigt.",
+          "message": "Jetzt ist der Zeitpunkt, die Verbindung zu priorisieren – vor Logistik."
+        },
+        "en-apnee": {
+          "title": "Emotionale Apnoe im System.",
+          "message": "Ihr tragt viel, oft still. Schafft euch einen sicheren Ort zu zweit."
+        }
+      }
+    },
+    "intro": {
+      "title": "Wenn Ehe zur Fabrik wird",
+      "p1": "Schwangerschaft, Geburt, Postpartum: Außen läuft es. Innen: Schnitt-Nächte, Körper im Wandel, Identitäten in Bewegung.",
+      "p2": {
+        "before": "Aus »ich will Dich verstehen« wird »wer ist schuld?«. Projektion, Interpretation, Vorwurf:",
+        "quotes": "»Du hilfst nie«, »Du übertreibst«, »Du verstehst nichts«."
+      },
+      "p3": "Nächte werden Schauplätze, Tage Autopilot. Väter im Dazwischen, Mütter zwischen Schuld und Ideal. In der Mitte: ein Kind, das das Klima spürt."
+    },
+    "parents": {
+      "dad": {
+        "title": "Vater im Versatz",
+        "p": "Oft als Logistik-Support gesehen: wichtig und doch am Rand. Ohne Platz für Gefühle: Rückzug, Gereiztheit oder Wut."
+      },
+      "mom": {
+        "title": "Mutter unter Druck",
+        "p": "Mental Load, soziale Erwartungen, innere Ansprüche – zwischen Überkontrolle und Erschöpfung. Ohne Gehör: Angriff, Vorwurf oder schützendes Schweigen."
+      }
+    },
+    "scope": {
+      "title": "Woran wir konkret arbeiten",
+      "p": "Raus aus »wer hat recht«, rein in »was geschieht mit uns«. Rollen, Erwartungen, Mental Load, Kommunikation – Team statt Gegnerschaft.",
+      "items": [
+        "• Was trägst du (Gefühle, Ängste, Müdigkeit)  • Versatz in Tempo, Bedürfnis, Bindungsstil benennen",
+        "• Sicherere Kommunikation etablieren  • Realistische Grenzen & Erwartungen setzen",
+        "• Gewaltfreie Kommunikation nutzen  • Meta-Perspektive aufs Familiensystem",
+        "• Beziehungs-Hygiene ritualisieren  • Paar, Elternschaft und Vergangenheit unterscheiden"
+      ],
+      "note": "Kein Ersatz für Paartherapie oder Medizin. Wir strukturieren Gespräch, Entscheidung und Organisation rund um den Übergang."
+    },
+    "risks": {
+      "kicker": "Wenn Spannungen Wurzeln schlagen",
+      "title": "Ignorierte Signale treffen Paar, Eltern und Kind.",
+      "p1": "Ohne Benennung kippt Verstehen in Schuld. Angriffe statt Fragen. Nächte Streitfelder, Tage Überleben.",
+      "p2": "Langfristig: Musterkonflikte, Rückzug, Verachtung. Chronische Müdigkeit, Angst, Hamsterrad – Risiko für Burnout und Entfremdung.",
+      "note": {
+        "part1": "Bei häufigen Konflikten, Gewalt (verbal/psychisch/physisch), dunklen Gedanken, Panik oder anhaltender Not: kontaktiert bitte ",
+        "bold": "Ärzt:innen, Psycholog:innen oder Paar-/Familientherapie",
+        "part2": ". Dieses Angebot ergänzt, ersetzt aber keine Therapie."
+      },
+      "signals": {
+        "title": "Warnsignale",
+        "s1": "Stark gestörter Schlaf, Nachtstreit, Kloß im Bauch am Morgen",
+        "s2": "Schnell von Missverstehen zu »Du immer/nie …«",
+        "s3": "Rückzug, Gesprächsvermeidung, Bildschirm-Flucht",
+        "s4": "Gefühl von »zu viel« oder »eingesperrt« – nichts reicht",
+        "footer": "Wir arbeiten präventiv Verständnis, Sprache und Entscheidungen zurück ins System."
+      }
+    },
+    "beforeAfter": {
+      "before": "Vorher",
+      "after": "Nachher",
+      "beforeList": [
+        "Gespräche kreisen um Logistik, Aufgaben, Vorwürfe",
+        "Rollen erschöpfen, ohne gesehen zu werden",
+        "Viel Liebe – spürbare Anspannung im Alltag"
+      ],
+      "afterList": [
+        "Gemeinsame Sprache für Schwieriges – ohne Schuldige",
+        "Väter als emotionale Präsenz anerkennen",
+        "Mütter dürfen verletzlich sein – gehalten & geschätzt",
+        "Ein Zuhause, in dem Erwachsene menschlich sein dürfen – nicht perfekt"
+      ]
+    },
+    "testimonial": {
+      "quote": "»Wir dachten, wir müssten nur durchhalten. Heute reden wir wieder – nicht nur organisieren. Wir sind wieder Team – nicht nur Eltern.«",
+      "name": "Sara & Youssef, Eltern eines 8-Monats-Babys",
+      "role": "Paar- & Eltern-Begleitung",
+      "alt": "Begleitetes Paar"
+    }
+  },
+  "ancrage": {
+    "hero": {
+      "alt": "Brücke zwischen Kulturen",
+      "badge": "Interkulturalität • Studierende, Eltern, Führung",
+      "title": "Menschen, die Welten verweben",
+      "line1": "Du sitzt nicht »zwischen zwei Stühlen«. Du bist die Brücke.",
+      "line2": "Wenn Du Dich bewohnst, bist Du überall zu Hause.",
+      "scope": "Scope",
+      "prevention": "Prävention",
+      "contact": "Kontakt"
+    },
+    "cta": {
+      "primary": "Reise starten",
+      "title": "Mach aus dem Dazwischen Dein Terrain",
+      "body": "Klärungs-Session: Biografie, Loyalitäten, aktuelle Entscheidungen – erste Bausteine für stabiles inneres Ankommen."
+    },
+    "quiz": {
+      "kicker": "Wie steht es um Dein Zugehörigkeitsgefühl?",
+      "progress": "Frage {{n}} / {{total}}",
+      "yes": "Ja",
+      "no": "Nein",
+      "reset": "Test wiederholen",
+      "q1": "Fühltest Du Dich schon einmal »zu viel« in Land oder Gruppe?",
+      "q2": "Passt Du Sprache/Verhalten oft stark dem Kontext an?",
+      "q3": "Fühlst Du Dich manchmal fremd – selbst unter Deinen Leuten?",
+      "result": {
+        "title": "Deine innere Karte beginnt hier",
+        "high": "Reich an Erfahrung, manchmal schwer zu tragen. Wir formen Last zu Ressource.",
+        "low": "Du bist auf gutem Weg. Mit Sprache für Deine Codes wird es bewusstes Kapital.",
+        "cta": "Meinen Weg erkunden"
+      },
+      "cta": "Meinen Weg erkunden"
+    },
+    "intro": {
+      "title": "Leben zwischen mehreren Welten",
+      "p1": "Rückkehr, Neuanfang, internationale Teams, Studium fern der Familie: auf dem Papier reich – im Alltag Anpassungs-Erschöpfung.",
+      "p2": "Implizite Codes, Erwartungen, Loyalitäten variieren. Ohne Sprache dafür: überall Versatz – hier zu viel, dort zu wenig.",
+      "p3": {
+        "before": "Die wiederkehrende Frage:",
+        "quote": "»Wie bleibe ich mir treu, ohne eine meiner Welten zu verraten?«"
+      }
+    },
+    "scope": {
+      "title": "Woran wir praktisch arbeiten",
+      "p": "Ziel: Interkulturalität wird Identitäts- und Karriere-Kapital. Wir klären Geschichte, Codes und Platz in jedem Kontext.",
+      "items": [
+        "• Timeline: Länder, Brüche, Schlüsselmomente  • Unsichtbare Loyalitäten (Familie, Kultur, Religion, Unternehmen)",
+        "• Implizite Codes (Sagbares/Nichtsagbares)  • Do’s & Don’ts pro Umfeld",
+        "• Ausgerichtete Haltung: Respekt, Klarheit, Grenzen  • Kommunikation in interkulturellen Settings",
+        "• Aus »zu viel/zu wenig« wird strategische Kompetenz  • Entscheidungen (bleiben, gehen, zurückkehren) aus Dir heraus"
+      ],
+      "note": "Kein Therapie-Setting, sondern strukturierter Reflexions- und Entscheidungsraum – mit systemischer, interkultureller Linse."
+    },
+    "risks": {
+      "kicker": "Wenn das Dazwischen namenlos bleibt",
+      "title": "Ignorierte Komplexität trifft Identität und Beziehungen.",
+      "p1": "Dauer-Anpassung, Impostor-Gefühl, Isolation, Teamkonflikte – privat wie beruflich.",
+      "p2": "Im Job: Missverständnisse eskalieren, Vertrauen sinkt, Performance leidet. Privat: Loyalitätskonflikte, Brüche, leiser Rückzug.",
+      "note": {
+        "part1": "Bei starker oder anhaltender Belastung (Sinnverlust, Angst, Isolation) bitte ",
+        "bold": "medizinisch/psychologisch abklären",
+        "part2": ". Dieses Angebot ergänzt, ersetzt aber nicht."
+      },
+      "signals": {
+        "title": "Warnsignale",
+        "s1": "Nie ganz »am Platz« – selbst im Vertrauten",
+        "s2": "Anpassungs-Müdigkeit: Codes/Ton/Rolle ständig wechseln",
+        "s3": "Wiederkehrende Missverständnisse im Team/mit Familie",
+        "s4": "Entscheidungen vertagen aus Angst, ein Lager zu enttäuschen",
+        "footer": "Wir benennen Dynamiken, geben Raster – Komplexität wird Kompass."
+      }
+    },
+    "beforeAfter": {
+      "before": "Vorher",
+      "after": "Nachher",
+      "beforeList": [
+        "Zwischen Welten – ohne Erlaubnis für eines davon",
+        "Entscheiden nach Außen-Erwartungen",
+        "Reaktive Kommunikation: Miss- & Untertöne, schwelende Konflikte"
+      ],
+      "afterList": [
+        "Zuhause zuerst in Dir – überall",
+        "Codes lesen & Unausgesprochenes klären",
+        "Interkulturalität als Asset: Leadership, Verhandlung, Brücken-Projekte"
+      ]
+    },
+    "testimonial": {
+      "quote": "»Früher glaubte ich, wählen zu müssen. Heute lasse ich Welten sprechen – und übernehme Verantwortung für meinen Weg.«",
+      "name": "Lina, 34 zwischen Casablanca und Berlin",
+      "role": "Interkulturelle Begleitung & Leadership",
+      "alt": "Person zwischen Ländern"
+    }
+  },
+  "investment": {
+    "imageAlt": "Zeitlose Eleganz",
+    "title": "Hier beginnt die Erzählung",
+    "tagline": "Dein Wert Investment",
+    "p1": "Manche Investitionen prägen mehr als Erfolg, sie ordnen Deine Lebensgeschichte.",
+    "p2": "Jeder Mensch, jede Biografie, jede Kultur verdient Begleitung nach Maß für ein geordnetes Inneres.",
+    "p3": "Diese Veränderung geht mit Dir in jeden Raum, in jede Entscheidung bis in Deinen Blick im Spiegel.",
+    "p4_line1": "Kein künstlicher Wandel. Keine Kosmetik.",
+    "p4_line2": "Sondern die präzise Arbeit am inneren System gesammelt, sortiert, gestärkt.",
+    "p5": "Würdevolles Handwerk für ein Unikat: Dich.",
+    "reveal_label": "",
+    "reveal_title": "Das Meistererk das bist Du.",
+    "reveal_p1": "Das seltene Stück im Zentrum.",
+    "reveal_p2": "",
+    "reveal_p3": "Kein Glanz aus der Dose, sondern fachkundige Restaurierung.",
+    "reveal_note": "Mind'UP ist genau diese Pflege.",
+    "point1_title": "Investition im Kontext.",
+    "point1_text": "Honorare angepasst an Land, Setting (privat/business) und Realität.",
+    "point2_title": "Luxuriös – und zugänglich.",
+    "point2_text": "Tiefe Substanz, flexible Formate. Du wählst, was dient.",
+    "point3_title": "Sprachen & Kulturen.",
+    "point3_text": "Arabisch • Französisch • Deutsch Deine Tonalität bleibt hörbar.",
+    "pricing_from": "Ab",
+    "region_europe": "Europa",
+    "region_morocco": "Marokko",
+    "region_gcc": "GCC",
+    "region_gcc_price": "285€",
+    "per_session": "pro Einzelsession",
+    "note_inline": "*Spezielle/immersive Programme auf Anfrage (Transitionen, Business, Matreszenz …)",
+    "note_foot": "Preis gilt für private Einzelsessions – ohne Unternehmenskontext.",
+    "cta": "Explorations-Gespräch (30 Min) buchen",
+    "cta_note": ""
+  },
+  "privilege": {
+    "title": "Für wen ist dieses Privileg?",
+    "text1": "Für die, die spürt: Ein neues Kapitel beginnt – Worte fehlen noch.",
+    "text2": "Für die, die vieles probierte – und nun den Schlüssel sucht, der innere Türen öffnet.",
+    "text3": "Für die, die in die unsichtbare Infrastruktur ihres Lebens investiert: Fundamente, die Stürmen Choreografie geben."
+  },
+  "journey": {
+    "title": "Unsere Reise",
+    "headerSuffix": "Die Neugründung",
+    "headerLead": "Vier Phasen der Verankerung – von Klarheit zu Autonomie.",
+    "steps": {
+      "1": {
+        "title": "Erstes Treffen",
+        "subtitle": "30 Minuten",
+        "description": "Unverbindlich. Du erzählst, ich höre und wir prüfen ob die Chemie passt.",
+        "duration": "30 Min kostenfrei"
+      },
+      "2": {
+        "title": "Ziel & Richtung",
+        "subtitle": "Wir zeichnen Deine Route",
+        "description": "Was drückt? Wohin willst Du? was dich bisher aufhält?",
+        "duration": "Erste Session"
+      },
+      "3": {
+        "title": "Transformations-Sessions",
+        "subtitle": "Im Kern der Begleitung",
+        "description": "Sicherer Raum, tiefes Arbeiten. Alle 2–3 Wochen, Zeit für Integration.",
+        "duration": "6–10 × 60-90 Min"
+      },
+      "4": {
+        "title": "Integration & Eigenständigkeit",
+        "subtitle": "Du führst Deinen Prozess",
+        "description": "Eigene Tools, ruhiges Vertrauen, klare Kompassnadel.",
+        "duration": "Für Dein Leben"
+      }
+    },
+    "ctaTitle": "Bereit für Deinen Wandel?",
+    "ctaText": "Der erste Schritt ist ein Gespräch – nicht ein Vertrag.",
+    "ctaPrimary": "Kennenlern-Session buchen",
+    "ctaSecondary": "Mehr erfahren"
+  },
+  "art": {
+    "hero": {
+      "alt": "Mensch in stiller Ausrichtung",
+      "badge": "Systemische Transformation • Frauen & Männer",
+      "title": "Das Selbst jenseits der Rollen",
+      "subtitle": "Was, wenn Erschöpfung kein Kraftmangel ist – sondern zu viele Rollen zugleich?",
+      "links": {
+        "scope": "Scope",
+        "prevention": "Prävention",
+        "contact": "Kontakt"
+      },
+      "cta": "Ich mache den ersten Schritt"
+    },
+    "intro": {
+      "title": "An den Menschen mit vielen Rollen …",
+      "p1": {
+        "beforeQuote": "Kompetent im Job, präsent zu Hause, verlässlich im Freundeskreis und doch die Frage:",
+        "quote": "„Wer bin ich, wenn niemand etwas von mir braucht?“"
+      },
+      "man": {
+        "title": "Der Mann hinter der Rüstung",
+        "body": "Versorgen. Schützen. Liefern. »Alles gut« sagen, wenn es innen brennt. Hinter der Rüstung: ein Mensch, der gehört und gesehen werden will."
+      },
+      "woman": {
+        "title": "Die Frau hinter der Heldin",
+        "body": "Aus »Du kannst alles« wurde »Du musst alles«. Unter Ansprüchen sehnt sich ein Teil nach Loslassen – geliebt um des Seins willen, nicht der Leistung."
+      }
+    },
+    "scope": {
+      "title": "Woran wir konkret arbeiten",
+      "description": "Ziele, Entscheidungen, Überzeugungen, Werte, Selbstbild, Platz im System. Ziel: Kurs korrigieren, bevor Überleben zur Norm wird.",
+      "cards": [
+        "• Ziele defenieren + Erfolgskriterien•  Entscheidungsfindung (privat/beruflich)",
+        "• Glaubesätze reframing• Werte & Grenzen klären",
+        "• Selbstwert & Selbstmitgefühl stärken• Stress & Selbstkritik regulieren",
+        "• Mentale Hygiene etablieren• Klar & respektvoll kommunizieren GFK"
+      ],
+      "notice": "Bei starken/anhaltenden Symptomen (Schlaf, Panik, Suizidgedanken, Erschöpfung) bitte medizinisch/psychologisch abklären. Coaching ersetzt keine Therapie."
+    },
+    "prevention": {
+      "badge": "Wenn der Körper stoppt und der Kopf weiter drückt",
+      "title": "Ignorierte Signale belasten die Psyche.",
+      "p1": "Wer ständig hält, überlastet das Nervensystem: Müdigkeit, Reizbarkeit, Fokus-Löcher, Verlust an Freude, Autopilot. Später: Erschöpfung, Angst, Burnout.",
+      "p2": "Wir greifen früh: Ziele, Entscheidungen, Werte, Selbstwert, Haltung. Damit Überleben nicht Standard wird.",
+      "p3": "Werden Zeichen stark/andauernd und beeinträchtigen Schlaf, Arbeit, Beziehung – bitte Fachpersonen aufsuchen.",
+      "sidebar": {
+        "title": "Worauf achten?",
+        "items": [
+          "Dauerhafte Schlafstörung, Müdigkeit am Morgen",
+          "Reizbarkeit, Sensitivität, Beziehungsspannung",
+          "Brain Fog, Vergesslichkeit, Konzentrationsprobleme",
+          "Hamsterrad zwischen Job und Familie, Sinnverlust"
+        ]
+      }
+    },
+    "tabs": {
+      "before": "Vorher",
+      "after": "Nachher",
+      "beforeItems": [
+        "Identität klebt an Rollen & Leistung",
+        "Konflikte aus unbewussten Mustern",
+        "Bedürfnisse & Grenzen unklar"
+      ],
+      "afterItems": [
+        "Erlaubnis zum Sein jenseits der Funktion",
+        "Klar & mitfühlend sprechen",
+        "Ruhige, ausgerichtete Präsenz"
+      ]
+    },
+    "cta": {
+      "title": "Vom Überleben ins Gestalten",
+      "body": "Schritt #1: fokussiertes Gespräch – Priorität klären, nächsten Schritt setzen.",
+      "button": "Ich mache den ersten Schritt"
+    },
+    "testimonial": {
+      "quote": "„Ich hatte mich aus den Augen verloren. Heute erkenne ich mich wieder.“",
+      "alt": "Portrait Marc",
+      "name": "Marc, 42",
+      "meta": ""
+    },
+    "quiz": {
+      "label": "Kurz-Diagnose",
+      "buttonPrimary": "Meinen Weg entdecken",
+      "buttonRetry": "Test wiederholen",
+      "questions": [
+        {
+          "question": "Allein fühlst Du oft …",
+          "options": [
+            "Tiefe Ruhe und Frieden",
+            "Leichte Unruhe ohne Grund",
+            "Drang nach Ablenkung",
+            "Tiefe Müdigkeit und Leere"
+          ]
+        },
+        {
+          "question": "Deinen Selbstwert misst Du vor allem an …",
+          "options": [
+            "Deinen Ergebnissen",
+            "Meinungen anderer",
+            "Deiner Fähigkeit zu helfen",
+            "Deinem Sein – unabhängig von Leistung"
+          ]
+        },
+        {
+          "question": "Auf starke Emotionen reagierst Du meist …",
+          "options": [
+            "Kontrollierend, für Dich behaltend",
+            "Sofort ausdrückend",
+            "Bedeutung verstehen wollend",
+            "Überfordert"
+          ]
+        }
+      ],
+      "results": {
+        "aligne": {
+          "title": "Du bist bereits gut ausgerichtet.",
+          "message": "Die Verbindung steht – wir vertiefen sie."
+        },
+        "enConscience": {
+          "title": "Dein Bewusstsein erwacht.",
+          "message": "Du spürst den Versatz – perfekter Zeitpunkt für Veränderung."
+        },
+        "enTransformation": {
+          "title": "Es ruft nach Wandel.",
+          "message": "Rollen sind schwer geworden – Zeit, Deine Essenz zu leben."
+        }
+      }
+    }
+  },
+  "domains": {
+    "title": "Felder der Transformation",
+    "subtitle": "Räume, die Dich zentrieren, erden und in Deinem Tempo verändern.",
+    "quote": "Diese Räume machen Dich nicht anders – sie bringen Dich zu Dir.",
+    "domain1": {
+      "title": "Systemische Transformation",
+      "subtitle": "Persönliches & Identitätscoaching • Frauen & Männer",
+      "shortTitle": "Systemisches Coaching",
+      "intro": "Wertearbeit, Selbstbild, innere Konflikte, Lebensbalance.",
+      "bullets": [
+        "Die deutsche 'Alles-im-Griff-Haltung' ablegen lernen",
+        "Gefühle wieder zulassen ohne Kontrollverlust",
+        "Sinn finden jenseits von Leistung und Status",
+        "Die eigene Stimme unter all den Erwartungen wiederfinden"
+      ],
+      "impact": "Du reagierst weniger – und wählst mehr. Du weißt, wofür Du Ja sagst – und wozu nicht.",
+      "cta": "Meinen Kern entdecken"
+    },
+    "domain2": {
+      "title": "Paar & Elternschaft • Mutter & Vater",
+      "subtitle": "Eurem Familiensystem Luft geben ob Geburt oder Neuanfang ",
+      "shortTitle": "Paar & Elternschaft",
+      "intro": "In Familien und Beziehungen wird oft über Gefühle ,über Verletzungen ,über die Dinge, die wirklich wehtun geschwiegen.",
+      "bullets": [
+        "Die Sprachlosigkeit in Gefühlskommunikation überwinden",
+        "Authentische Gespräche führen ohne Vorwürfe -GFK-",
+        "Verletzlichkeit zeigen als Stärke begreifen",
+        "Generationenübergreifende Muster durchbrechen"
+      ],
+      "impact": "Du findest Worte für das, was bisher ungesagt blieb. Beziehungen werden tiefer, ehrlicher, nährender.",
+      "cta": "Sprache finden"
+    },
+    "domain3": {
+      "title": "Zwischen Welten zuhause",
+      "subtitle": "Für Menschen mit Migrationshintergrund in Deutschland",
+      "shortTitle": "Zwischen Welten zuhause",
+      "intro": "Du lebst zwischen Kulturen der deutschen und deiner Herkunftskultur. Manchmal fühlst du dich nirgends ganz zugehörig.",
+      "bullets": [
+        "Deutsche Direktheit mit orientalischer Herzlichkeit verbinden",
+        "Identitätskonflikte lösen und zur Stärke machen",
+        "In beiden Kulturen sicher navigieren lernen",
+        "Das Beste aus beiden Welten integrieren"
+      ],
+      "impact": "Du verwandelst den 'Kulturkonflikt' in deine größte Stärke und findest deinen einzigartigen Platz.",
+      "cta": "Kulturelle Heimat finden"
+    }
+  },
+  "prev": "Zurück",
+  "next": "Weiter",
+  "yes": "Ja",
+  "no": "Nein",
+  "vision": {
+    "title": "Systemisch, interkulturell",
+    "title2": "und tief menschlich",
+    "subtitle": "Mind'UP — mehr als Coaching",
+    "text1": "Der richtige Coach versteht Deine Kultur-Codes und die Sprache des Schweigens Deiner Geschichte.",
+    "text2": "Er/Sie hat Empathie für Deine Verletzlichkeit – und Strenge, sie in Kraft zu verwandeln.",
+    "text3": "Systemische Fragen wecken Deine eigene Weisheit.",
+    "approach": "Systemisch • Interkulturell • Menschlich",
+    "altTitle": "",
+    "altTitle2": "",
+    "cards": [
+      {
+        "title": "Systemischer Ansatz",
+        "body": "Alles geschieht im System: Familie, Kultur, Arbeit, Umfeld. Wir sehen Verknüpfungen – und starten dort, wo Hebel liegen."
+      },
+      {
+        "title": "Kultur- & Sprachintelligenz",
+        "body": "Du musst Deine Wurzeln nicht verleugnen, um erfolgreich zu sein. Wir halten Deine Authentizität – in beiden Welten."
+      },
+      {
+        "title": "Profession auf Niveau ICF & ISO",
+        "body": "Strenge Ethik, Vertraulichkeit, psychologische Tiefe. Arbeit an Überzeugungen, leisen Wunden und verborgener Stärke."
+      }
+    ],
+    "philo": {
+      "bgAlt": "Nachthimmel über Bergen – stille Präsenz",
+      "title": "Philosophie",
+      "brand": "Mind → Up",
+      "subtitle": "Bevor es aufwärts geht, wird innen leichter. Ordnung schafft Auftrieb.",
+      "mind": {
+        "title": "Mind",
+        "kicker": "Inneres Feld",
+        "body": "Wir zähmen die inneren Stimmen: Konflikte, die Entscheidung trüben. Wird es innen klar, wird Wahl ruhiger.",
+        "note": "Am Ursprung arbeiten – nicht am Symptom."
+      },
+      "up": {
+        "title": "Up",
+        "kicker": "Erhebung in Umsetzung",
+        "body": "Vom Verstehen zum Tun: persönlicher Kompass, Werte-Kohärenz, Resilienz – Du lebst das stimmigste Selbst.",
+        "note": "Leise, kraftvolle Schritte – ohne Lärm."
+      },
+      "footer": "Zwischen Kopf und Herz entsteht Balance."
+    }
+  },
+  "firststep": {
+    "title1": "Der erste Schritt",
+    "title2": "ist keine Verpflichtung.",
+    "subtitle": "Er ist ein Anerkennen.",
+    "text1": "Wenn diese Worte vertraut klingen – wenn Timing sich richtig anfühlt –",
+    "text2": "lass uns 30 Minuten sprechen und prüfen, ob es passt.",
+    "quote": "Wenn Deine Augen langsamer werden, weiß ein Teil von Dir es schon.",
+    "cta": "Mind'UP-Kennenlernen buchen",
+    "note": "Mind'UP."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "s1": {
+      "title": "Unterschied Coaching vs. Therapie?",
+      "body": "Coaching richtet den Blick nach vorn: Ziele, Potenzial, Umsetzung. Therapie arbeitet primär mit Vergangenem. Meine Arbeit: mit Deinen aktuellen Ressourcen das Leben bauen, das zu Dir passt."
+    },
+    "s2": {
+      "title": "Warum interkulturell spezialisiert?",
+      "body": "Weil Mehrkulturalität ein Asset ist. Ich kenne die Dynamiken zwischen Sprachen, Werten und Codes – und begleite authentisch und tief."
+    },
+    "s3": {
+      "title": "Woran erkenne ich passende Begleitung?",
+      "body": "Demut, Deine Geschichte nicht besser zu kennen – und Expertise, ihr Potenzial zu öffnen. Verständnis für Blicke, Pausen und das Unausgesprochene."
+    },
+    "s4": {
+      "title": "Wie viele Sessions?",
+      "body": "Abhängig von Ziel & Tempo. Oft 6–10 Sessions im 2–3-Wochen-Rhythmus – genug Raum für Integration. Wir passen an Deine Realität an."
+    },
+    "prev": "Zurück",
+    "next": "Weiter"
+  },
+  "footer": {
+    "brand": {
+      "name": "Mind'UP",
+      "byline": "BY SANAA AIT BALLA",
+      "tagline": "Dein Weg beginnt hier. Du wirst gesehen, gehört und verstanden – als ganzer Mensch.",
+      "badge": "Professionelles, interkulturelles Coaching"
+    },
+    "headings": {
+      "services": "Leistungen",
+      "about": "Über Mind'UP",
+      "contact": "Kontakt",
+      "legal": "Rechtliches"
+    },
+    "links": {
+      "services": [
+        "Persönliche Begleitung",
+        "Mutterschaft & Postpartum",
+        "Business Coaching",
+        "Kennenlern-Session"
+      ],
+      "about": [
+        "Unser Ansatz",
+        "Über mich",
+        "Stimmen",
+        "Investition"
+      ],
+      "legal": [
+        "Impressum",
+        "Datenschutz",
+        "Allgemeine Bedingungen",
+        "Widerrufsrecht",
+        "Cookie-Richtlinie",
+        "ICF-Ethik"
+      ]
+    },
+    "contact": {
+      "email": "contact@mindup-coaching.com",
+      "phone": "+49 1 XX XX XX XX",
+      "locations": "Frankreich • Deutschland • Marokko"
+    },
+    "cta": {
+      "title": "Bereit zu starten?",
+      "text": "Gönn Dir stille Qualität: Wiederfinden, neu ordnen, losgehen.",
+      "button": "Kostenfreie Kennenlern-Session"
+    },
+    "bottom": {
+      "copyright": "© 2024 Mind'UP by Sanaa Ait Balla",
+      "icf": "ICF-zertifizierte Coach",
+      "rights": "Alle Rechte vorbehalten",
+      "backToTop": "Nach oben"
+    },
+    "finalMessage": "„Diese Seite ist kein Schaufenster. Sie ist ein warmer Raum, der leise sagt: Du musst nicht mehr alles tragen – tanze wieder mit Deinem Leben.“"
+  }
+}
